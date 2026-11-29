@@ -96,8 +96,16 @@
 }
 
 body {
-  background-image: url("/assets/themes/orionrobots/images/orion_content_bg_bright.jpg");
-  background-size: cover;
+  /* One 960x355 image, used twice: nebula end pinned left, circuit end pinned
+     right, so both show in the margins either side of the content. */
+  background-color: #000;
+  background-image:
+    url("/assets/themes/orionrobots/images/orion_content_bg_bright.jpg"),
+    url("/assets/themes/orionrobots/images/orion_content_bg_bright.jpg");
+  background-repeat: no-repeat;
+  background-position: left top, right top;
+  background-size: 55vw calc(55vw * 0.48), 55vw calc(55vw * 0.48); /* ~30% taller than natural ratio */
+  background-attachment: fixed;
 }
 
 body .container {

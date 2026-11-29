@@ -179,9 +179,6 @@ menu:
   - title: Robotics at home
     description: Start building and playing with robots
     url: /robotics_at_home.html
-  - title: FAQ
-    description: Orionrobots frequently asked questions
-    url: /faq.html
   - title: All Items
     description: All Items
     url: /archive.html
