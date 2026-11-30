@@ -1,4 +1,0 @@
-{
-    "layout": "post",
-    "permalink": "{{ categories }}{{ page.date | date: '%Y/%m/%d' }}/{{ page.fileSlug }}.html"
-}
