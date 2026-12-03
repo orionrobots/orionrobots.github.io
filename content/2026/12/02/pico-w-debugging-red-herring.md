@@ -9,7 +9,7 @@ thumbnail: content/2026/12/02/dojo-robot-top-wiring.jpg
 ---
 My wall avoiding robot kept stopping. The code was short, it was MicroPython on a Raspberry Pi Pico W, and it always hung in the same sort of place: a sleep.
 
-This happened back in September 2023, and I've written it up from my lab notes. This is how I chased it, including the very convincing wrong answer I reached along the way.
+This happened back in November 2023. In [A month of learning the hard way](/2023/11/30/a-month-of-learning-robotics-the-hard-way.html) I mentioned that my damaged Pico W made timing functions hang. This is a deeper dive into that timing problem and how it confused me for a few hours, written up from my lab notes, including the very convincing wrong answer I reached along the way.
 
 {% img_responsive "content/2026/12/02/dojo-robot-top-wiring.jpg", "The Coder Dojo robot from above, with a Pico W on a breadboard and bundles of labelled jumper wires" %}
 
@@ -163,7 +163,7 @@ I had a workaround of sorts, but no explanation.
 
 The Pico W was damaged.
 
-While moving wires around, I had knocked out the connection between the motor board and the Pico's VSYS and ground pins. I jammed them back in the wrong way round.
+I had put the motor board's power wires back the wrong way round, which is a story I told in [that earlier post](/2023/11/30/a-month-of-learning-robotics-the-hard-way.html#the-raspberry-pi-pico-w).
 
 Afterwards, the pins connected to the motor board would no longer output a signal. The timing problem was another symptom of the same damage. The same script ran happily on my other Picos - only this one misbehaved.
 
@@ -179,13 +179,7 @@ With a healthy board, there was nothing to fix. The distance sensor code I went 
 
 **Swap the board early.** I suspected it at the start. Running the test on a second Pico would have been the quickest experiment of all.
 
-I frequently use breadboards for wiring, and still would. They do mean taking great care to check the wiring:
-
-- **Watch for loose jumpers.** They get knocked out, and then put back in a hurry.
-- **Label your wires**, so you know where each one goes back.
-- **Beware off by one errors.** It's easy to plug in one row along, and the breadboard won't protect you.
-- **Check polarity, especially on power.** A breadboard will happily accept a reversed connection. One cost me a Pico.
-- **Move to polarised connectors when you can.** They only fit one way round.
+I frequently use breadboards for wiring, and still would. They do mean taking great care to check the wiring, and I've listed what I learned about that in [A month of learning the hard way](/2023/11/30/a-month-of-learning-robotics-the-hard-way.html#what-did-i-learn-from-this-mistake%3F).
 
 I later moved these robots to the Cytron Maker Pi RP2040, which has polarised Grove connectors for sensors.
 
