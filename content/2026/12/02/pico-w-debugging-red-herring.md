@@ -155,7 +155,7 @@ No pins, no sensor, no library - just sleeping. Changing what the function did g
 
 I wrote down: "5µs sleeps seem to make MicroPython unstable".
 
-My own table disagrees, as two 10µs sleeps also hung it. Going back to the sensor code, lengthening the stabilise delay to 20µs still hung. Lengthening the trigger pulse to 20µs made it stable.
+My own table disagrees, as two 10µs sleeps also hung it. Going back to the sensor code, lengthening the stabilise delay to 20µs still hung. Adding 20µs after the pulse in made it stable.
 
 I had a workaround of sorts, but no explanation.
 
