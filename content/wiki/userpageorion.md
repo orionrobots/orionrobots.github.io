@@ -5,7 +5,7 @@ date: 2005-12-19 23:50:48
 tags: [robot building, making robots]
 ---
 I am Danny Staple, otherwise known as Orion.
-I am the creator and maintainer of OrionRobots, and have authored most of its content, along with the [Learn Robotics Programming](https://amzn.to/3TmCJrN) book series.
+I am the creator and maintainer of OrionRobots, and have authored most of its content, along with the [Learn Robotics Programming](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575) book series.
 
 ![Danny Staple](galleries/gallery-6-orions-images/326-danny.jpg)
 
