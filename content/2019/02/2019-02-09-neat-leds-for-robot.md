@@ -31,6 +31,6 @@ These particular types are the Sparkfun LuMini. With 3 sizes of ring and a matri
 ## Where can I find out more?
 
 * [Sparkfun LuMini hookup guide](https://learn.sparkfun.com/tutorials/lumini-ring-hookup-guide/all)
-* In my book [Learn Robotics Programming](https://www.packtpub.com/hardware-and-creative/learn-robotics-programming), a chapter covers using addressable LED's like this to provide debug for the code running on the robot.
+* In my book [Learn Robotics Programming](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575), a chapter covers using addressable LED's like this to provide debug for the code running on the robot.
 
 Enjoy!

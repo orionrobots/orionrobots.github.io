@@ -39,7 +39,7 @@ I first came across this when building Spiderbot, the system had 3 servo motors 
 
 These are long tubes of PVC, which have a spiral cut all the way down (helical). You can then wind this around bunches of cables to neatly wrap them into bundles, with cables able to exit through the windings anywhere. THey are easy to take back off, although it takes a little time, and can be reused.
 
-This wrap is very inexpensive. It is useful in robot arms, Hexapods and in the [Learn Robotics 2nd Edition](https://packt.live/2NoZqhx) robot for keeping sensor wires under control.
+This wrap is very inexpensive. It is useful in robot arms, Hexapods and in the Learn Robotics 2nd Edition (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)) robot for keeping sensor wires under control.
 
 <a href="https://amzn.to/3C7wNyX"><img src="https://m.media-amazon.com/images/I/71NBZAkIVaL._AC_SX679_.jpg" width="200" height="200" alt="Spiral Cable Wrap, Cable Tidy Tube 4mm inner diameter">Spiral Cable Wrap, Cable Tidy Tube 4mm inner diameter (paid link)</a>
 

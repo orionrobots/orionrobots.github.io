@@ -49,7 +49,7 @@ distance_sensor_hcsr04.py   image_app_core.py           menu_server.service     
 distance_sensor_hcsr04.pyc  image_app_core.pyc          menu_server.socker          requirements.txt      templates
 ```
 
-The core of the code here, other than adaptations, is my [Learn Robotics Programming](http://packt.live/2XccaKe) code, likely first edition so could take some updates. However, much of it should still work.
+The core of the code here, other than adaptations, is my [Learn Robotics Programming](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575) code, likely first edition so could take some updates. However, much of it should still work.
 
 lets power up the Arduino part of the circuit. I'll need 6xAA batteries. NiMH's would be the best choice. Les put batteries in and try powering this bit up. I see no lights on it - so lets try an i2c scan from the Raspberry Pi.
 

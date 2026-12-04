@@ -5,15 +5,15 @@ permalink: /projects.html
 ---
 # What are we working on?
 
-## Learn Robotics Programming 2nd Edition
+## Learn Robotics Programming 3rd Edition
 
-I have written another book - Learn Robotics Programming, 2nd Edition is a book based on building a Raspberry Pi based robots. The book is intended for an absolute beginner, showing how to choose hardware, how to assemble it, then how to add sensors.
+I have written another book - Learn Robotics Programming, 3rd Edition is a book based on building a Raspberry Pi based robots. The book is intended for an absolute beginner, showing how to choose hardware, how to assemble it, then how to add sensors.
 
 Tasks your robot will be able to perform are obstacle avoiding, line following, face tracking, object tracking, speech recognition.
 
 You will learn how to drive it with your phone, how to add lights for a bright display of robot data. You will see how to write code to track your robots motion and orientation, so it can gauge how far it has gone or which compass direction it is facing.
 
-[Buy the 2nd edition of Learn Robotics Programming](http://packt.live/2XccaKe)
+[Buy the 3rd edition of Learn Robotics Programming](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)
 
 ## Piwars
 
