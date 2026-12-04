@@ -5,7 +5,7 @@ title: Learn Robotics Programming On The Raspberry Pi 3a+
 layout: post
 thumbnail: galleries/book_covers/B11057-learn-robotics-programming-1st-ed.png
 ---
-My [Learn Robotics Programming](https://amzn.to/2RZqPIy) book was written around the Raspberry Pi 3b+, however it did note that other Pis would work.
+The first edition of my Learn Robotics Programming book (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)) was written around the Raspberry Pi 3b+, however it did note that other Pis would work.
 
 Since the publishing of the first edition of Learn Robotics Programming, the Raspberry Pi 3a+ board has been released.
 
@@ -37,12 +37,10 @@ The Raspberry Pi 3a+ is definitely my new recommendation for building a robot, a
 
 ### About The Book
 
-(paid links)
-
-<div style="float: left; margin-right: 8px"><a href="https://amzn.to/2RZqPIy" class="pull-left" target="_blank">
+<div style="float: left; margin-right: 8px"><a href="https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575" class="pull-left" target="_blank">
 {% img_responsive "galleries/book_covers/B11057-learn-robotics-programming-1st-ed.png", "Learn Robotics Programming" %}
 </a></div>
 
-[Learn Robotics Programming](https://amzn.to/2RZqPIy) shows you how to build and program a Raspberry Pi based robot with Python in your own time. The book takes you through selecting the parts, assembling them into a robot, and then how to write Python code to make the robot do interesting things. What kind of things? Line following, object avoidance for a start. Or computer vision tasks like following a coloured object and looking at human faces.
+Learn Robotics Programming (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)) shows you how to build and program a Raspberry Pi based robot with Python in your own time. The book takes you through selecting the parts, assembling them into a robot, and then how to write Python code to make the robot do interesting things. What kind of things? Line following, object avoidance for a start. Or computer vision tasks like following a coloured object and looking at human faces.
 
 The programming sections are step by step, and does not assume more than elementary programming skills (written a few lines of code? Know how to work with if statements and for loops?). This is a great way to get started on a robotics hobby!

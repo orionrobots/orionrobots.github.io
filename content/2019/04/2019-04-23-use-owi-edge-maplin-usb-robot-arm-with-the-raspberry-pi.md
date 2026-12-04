@@ -29,4 +29,4 @@ I am assisted by my brilliant lab helper Helena, demonstrating this setup and sh
 
 ## The Headless Pi Setup
 
-The Raspberry Pi used is headless, a technique I've used extensively in [Learn Robotics Programming](https://amzn.to/2RZqPIy), my book on the subject. The Bonjour/mDNS/Zeroconf system is used to find the Raspberry Pi on a local network without needing to know it's IP address.
+The Raspberry Pi used is headless, a technique I've used extensively in Learn Robotics Programming (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)), my book on the subject. The Bonjour/mDNS/Zeroconf system is used to find the Raspberry Pi on a local network without needing to know it's IP address.
