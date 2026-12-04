@@ -184,3 +184,5 @@ I frequently use breadboards for wiring, and still would. They do mean taking gr
 I later moved these robots to the Cytron Maker Pi RP2040, which has polarised Grove connectors for sensors.
 
 If your code is doing something which makes no sense, and the hardware has had a fright, try the same code on another board before you believe your theory.
+
+If you'd like more robot debugging stories as I write them up, follow along on [Bluesky](https://bsky.app/profile/orionrobots.bsky.social), [Mastodon](https://fosstodon.org/@orionrobots), [Threads](https://www.threads.com/@orionrobots), [LinkedIn](https://www.linkedin.com/company/orionrobots) or [Facebook](https://www.facebook.com/orionrobots/), or grab the [RSS feed](/rss.xml).
