@@ -15,7 +15,7 @@ tags:
 - robotics at home
 title: Learn Robotics Programming Second Edition Video Announcement
 ---
-Further to my recent announcements about the publication of my book, [Learn Robotics Programming second edition](http://packt.live/2XccaKe) I have made a video talking about the books features, showing demonstrations of the robot you'll build in action.
+Further to my recent announcements about the publication of my book, Learn Robotics Programming second edition (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)), I have made a video talking about the books features, showing demonstrations of the robot you'll build in action.
 
 <div class="embed-responsive embed-responsive-16by9">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/wCL8LrQ8RcA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="true"></iframe>
@@ -25,8 +25,8 @@ This is the second best place to see that Raspberry Pi based Python3 robot track
 
 The first best place is to buy the book and build one yourself! Where you'll be able to do speech recognition, driving fixed distances, line following and more.
 
-* Order hear: [Learn Robotics Programming second edition](http://packt.live/2XccaKe)
+* Order here: [Learn Robotics Programming, latest (3rd) edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)
 * [More about the book](/2021/01/15/learn-robotics-programming-second-edition)
 * [Learn Robotics Programming Hardware List](/2021/02/19/hardware-shopping-list-2nd-ed)
 
-[![Learn robotics Programming 2nd Edition Cover](/galleries/learn-robotics-programming-2nd-edition/learn-robotics-programming-2nd-cover.jpg)](http://packt.live/2XccaKe)
+[![Learn robotics Programming 2nd Edition Cover](/galleries/learn-robotics-programming-2nd-edition/learn-robotics-programming-2nd-cover.jpg)](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)

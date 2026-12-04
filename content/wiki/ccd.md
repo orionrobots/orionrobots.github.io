@@ -11,4 +11,4 @@ They are essentially an exposed portion of a chip made with the same fabrication
 ## Links
 
 - <http://en.wikipedia.org/wiki/Charge-coupled_device> - More detailed coverage on Wikipedia.
-- Make a robot with basic computer vision, using [Learn Robotics Programming, 2nd Edition](https://packt.live/2NoZqhx). You will build a robot that includes a camera mounted on a Pan/Tilt bracket, and use it to track faces, follow coloured objects and follow lines. Or just to drive a robot through a phone with a robots-eye view of the world.
+- Make a robot with basic computer vision, using [Learn Robotics Programming, 3rd Edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575). You will build a robot that includes a camera mounted on a Pan/Tilt bracket, and use it to track faces, follow coloured objects and follow lines. Or just to drive a robot through a phone with a robots-eye view of the world.

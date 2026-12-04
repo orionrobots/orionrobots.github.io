@@ -12,7 +12,7 @@ Today was getting some basics in place to start testing this.
 
 ## Wifi
 
-The WiFi settings were still for another network. I needed to change them. Using the same headless techniques as shown in [Learn Robotics Programming 2nd Edition](http://packt.live/2XccaKe) I took out the micro-sd from the robot, and using my laptop, added a file called `wpa_supplicant.conf` to the boot partition with my new network settings. When the Raspberry Pi boots, it will use this to replace the existing settings.
+The WiFi settings were still for another network. I needed to change them. Using the same headless techniques as shown in Learn Robotics Programming 2nd Edition (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)) I took out the micro-sd from the robot, and using my laptop, added a file called `wpa_supplicant.conf` to the boot partition with my new network settings. When the Raspberry Pi boots, it will use this to replace the existing settings.
 
 ## Operating system refresh
 

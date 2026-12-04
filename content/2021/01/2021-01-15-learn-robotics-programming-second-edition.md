@@ -27,7 +27,7 @@ Hello, I've some great news.
 
 On February 12th, 2021, Learn Robotics Programming 2nd Edition will be released and is now on pre-order!
 
-[![Learn robotics Programming 2nd Edition Cover](/galleries/learn-robotics-programming-2nd-edition/learn-robotics-programming-2nd-cover.jpg)](http://packt.live/2XccaKe)
+[![Learn robotics Programming 2nd Edition Cover](/galleries/learn-robotics-programming-2nd-edition/learn-robotics-programming-2nd-cover.jpg)](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)
 
 This is a step-by-step guide to building and programming a RaspberryPi python robot. Pick up robotics fundamentals. This is a great book for anyone who wants to learn robotics at home.
 
@@ -40,7 +40,7 @@ Build a robot with ultrasonic sensors to detect distances, to detect how far the
 All done in python 3 on the Raspberry Pi.
 Build a voice agent to control the robot. Interact using an #OpenCV enabled camera for face recognition, colored object tracking and line following.
 
-* Links to order: <http://packt.live/2XccaKe>
+* Order the latest (3rd) edition: <https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575>
 * UK: <https://www.amazon.co.uk/Learn-Robotics.../dp/1839218800>
 * [Video Announcement](https://www.youtube.com/watch?v=wCL8LrQ8RcA)
 * [Learn Robotics Programming Hardware List](/2021/02/19/hardware-shopping-list-2nd-ed)

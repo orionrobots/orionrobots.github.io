@@ -15,7 +15,7 @@ tags:
 - robotics at home
 title: Interview with Danny Staple
 ---
-This week I was interviewed by Packt Publishing, the publisher of [Learn Robotics Programming second Edition](http://packt.live/2XccaKe), on how my experience with writing the book has been.
+This week I was interviewed by Packt Publishing, the publisher of Learn Robotics Programming second Edition (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)), on how my experience with writing the book has been.
 
 Come and see my interview at <https://authors.packtpub.com/interview-with-danny-staple/>.
 

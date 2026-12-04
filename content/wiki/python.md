@@ -4,7 +4,7 @@ title: Python
 tags: [programming, robotics, python programming, robot programming]
 date: 2004-11-19 23:30:33
 ---
-Python is a programming language which is great for programming robots with the Raspberry Pi computers. It is the language used as the basis of my robotics book [Learn Robotics Programming, 2nd Edition](https://packt.live/2NoZqhx)
+Python is a programming language which is great for programming robots with the Raspberry Pi computers. It is the language used as the basis of my robotics book [Learn Robotics Programming, 3rd Edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)
 
 It is interpreted, and not compiled like C. This means it takes a speed hit. However it is written with such a simple and high level command set that it more than compensates. It allows 400 line C programs to be written in 3 lines - which may boil down to faster, more efficient C code than the 400 line program anyway.
 

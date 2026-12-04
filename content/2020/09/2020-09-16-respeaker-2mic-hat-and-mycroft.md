@@ -20,7 +20,7 @@ Voice Assistants like Mycroft are a cool bit of technology, and running them on 
 
 ## Intro
 
-I am currently updating and refreshing content for a second edition of [Learn Robotics Programming](http://packt.live/2XccaKe). One of the areas I was never happy with was the installation of this sound device.
+I am currently updating and refreshing content for a second edition of Learn Robotics Programming (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)). One of the areas I was never happy with was the installation of this sound device.
 
 This is specifically for the ReSpeaker 2 Mic hat, which uses a WM8960 codec. It will not work for the other ReSpeaker devices.
 
