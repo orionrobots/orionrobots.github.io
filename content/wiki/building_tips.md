@@ -10,7 +10,7 @@ date: 2013-05-02 20:34:32
 
 ## Learning to build your first robot
 
-The book [Robotics at Home with Raspberry Pi Pico](https://amzn.to/3T4wXM5) is a great way to get started with building robots.  It is a step by step guide to designing and building a floor rover robot and programming it. You'll also build an arena to test the robot in.
+The book [Robotics at Home with Raspberry Pi Pico](https://www.amazon.co.uk/Robotics-Home-Raspberry-Pico-autonomous-ebook/dp/B0BQN2GZ9W) is a great way to get started with building robots.  It is a step by step guide to designing and building a floor rover robot and programming it. You'll also build an arena to test the robot in.
 
 You'll be introduced to tools, techniques and materials that you can use to build your own robots.  The book is written for beginners, but also has plenty of tips for more experienced robot builders. Included subjects are FreeCAD, moving motors with the Raspberry Pi Pico, using Pico PIO (programmable input output) to read motor quadrature encoders, connecting two VL53L1X time of flight sensors to the Pico and learning the PID algorithm to control the robot. You extend the robot further with Bluetooth BLE, an Inertial Measurement Unit (IMU) and program it to find it's location in an arena with the Monte Carlo Localization algorithm.
 

@@ -111,7 +111,7 @@ Here is how I plan to make this happen:
 * Tagging poses and their descendants
 
 I've already decided I'll use Python on the Raspberry Pi for this, with Matplotlib.
-I'll use a simple flask serve to serve up visualisation data similar to those used in my "[Learn Robotics Programming](https://amzn.to/41JdHr7)" books.
+I'll use a simple flask serve to serve up visualisation data similar to those used in my "[Learn Robotics Programming](https://www.amazon.co.uk/gp/product/B08M6HC3JH)" books.
 
 ## Mounting plan
 
