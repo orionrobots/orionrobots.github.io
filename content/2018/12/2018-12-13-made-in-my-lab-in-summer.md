@@ -10,7 +10,7 @@ There has been a robotics book, some smaller makes, some stuff I needed while wo
 ## The book
 
 For the majority of summer, I was working on my book,
-[Learn Robotics Programming: Build and control autonomous robots using Raspberry Pi 3 and Python](https://www.amazon.co.uk/Learn-Robotics-Programming-autonomous-Raspberry/dp/1789340748).
+Learn Robotics Programming: Build and control autonomous robots using Raspberry Pi 3 and Python (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)).
 This involved writing, robot building, electronics, coding and research. The research led to a couple of spin off videos, like getting LED's and line followers combined:
 
 <div class="embed-responsive embed-responsive-16by9">

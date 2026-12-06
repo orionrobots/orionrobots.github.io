@@ -41,7 +41,7 @@ It allows you to specify a username in the command - `ssh pi@raspberrypi.local` 
 
 ## About Learn Robotics Programming - Second Edition
 
-In [Learn Robotics Programming - Second Edition](https://www.amazon.co.uk/Learn-Robotics-Programming-AI-enabled-autonomous/dp/1839218800), a reader is shown how to build a Raspberry Pi based small robot.
+In Learn Robotics Programming - Second Edition (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)), a reader is shown how to build a Raspberry Pi based small robot.
 The little wheeled robot is programmed in Python, and the reader is shown how to add sensors, like encoders to track wheel movement and make accurate turns, distance sensors to detect walls and avoid collisions, an Inertial Measurement Unit to track compass headings.
 
 Later in the book, the reader adds a camera, and can use it to track faces and follow objects.

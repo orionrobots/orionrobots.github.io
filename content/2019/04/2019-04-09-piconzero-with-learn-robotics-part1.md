@@ -5,7 +5,7 @@ title: Using The Picon Zero with Learn Robotics Programming - Part 1
 layout: post
 ---
 ![Title image](/assets/2019-04-09-piconzero-book-part-1/IMG_20190409_213027.jpg){.class="img-fluid"}
-When writing the book [Learn Robotics Programming](https://www.amazon.co.uk/Learn-Robotics-Programming-autonomous-Raspberry-ebook/dp/B07DT9R42B), I took the reader through choosing a motor controller, so they would be able to pick their own.
+When writing the first edition of Learn Robotics Programming (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)), I took the reader through choosing a motor controller, so they would be able to pick their own.
 I then made a recommendation for the Full Function Motor Hat - a motor hat available from Alibaba, eBay and Amazon from time to time.
 This hat is internationally available, but my preferred motor controller board, if you can purchase it, is the 4Tronix Picon Zero.
 
