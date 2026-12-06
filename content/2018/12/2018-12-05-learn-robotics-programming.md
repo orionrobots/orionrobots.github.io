@@ -6,9 +6,7 @@ layout: post
 ---
 Tonight I am proud to announce that available to buy in most online bookshops is my new book, Learn Robotics Programming.
 
-(paid link)
-
-[Learn Robotics Programming: Build and control autonomous robots using Raspberry Pi 3 and Python](https://amzn.to/2RA5u43)
+[Learn Robotics Programming: Build and control autonomous robots using Raspberry Pi 3 and Python](https://www.amazon.co.uk/Learn-Robotics-Programming-autonomous-Raspberry/dp/1789340748)
 
 In this book, aimed at enthusiasts who have done a little coding, I show them how to start building a robot step by step, creating plans and designs, understanding what parts are chosen and why, looking at the trade-offs for building a robot.
 
@@ -31,4 +29,4 @@ The book also shows experience while working with robotics, like ensuring the co
 
 (paid links)
 
-The book can be purchased at [Amazon](https://amzn.to/2RA5u43), [Packt](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575), [Foyles](https://www.foyles.co.uk/witem/computing-it/learn-robotics-programming-build-and-co,danny-staple-9781789340747) and [Waterstones](https://www.waterstones.com/book/learn-robotics-programming/danny-staple/9781789340747).
+The book can be purchased at [Amazon](https://www.amazon.co.uk/Learn-Robotics-Programming-autonomous-Raspberry/dp/1789340748), [Packt](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575), [Foyles](https://www.foyles.co.uk/witem/computing-it/learn-robotics-programming-build-and-co,danny-staple-9781789340747) and [Waterstones](https://www.waterstones.com/book/learn-robotics-programming/danny-staple/9781789340747).

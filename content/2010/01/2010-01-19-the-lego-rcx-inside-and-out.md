@@ -46,11 +46,11 @@ The Lego RCX is no longer available, but there are many books on the subject wor
 
 (paid links)
 
-{% amazon_media "/amazon_product_images/51WPUFfE3BL.jpg", "Classic Lego Mindstorms Projects and Software Tools: Award-Winning Designs from Master Builders", "https://amzn.to/3VQk0rG" %}
+{% amazon_media "/amazon_product_images/51WPUFfE3BL.jpg", "Classic Lego Mindstorms Projects and Software Tools: Award-Winning Designs from Master Builders", "https://www.amazon.co.uk/Classic-Mindstorms-Projects-Software-Tools/dp/159749089X" %}
     Stacked with ideas to get more from an RCX kit with concepts that translate to later revisions and other Lego kits.
 {% endamazon_media %}
 
-{% amazon_media "content/amazon_product_images/71O7fqvyWML._AC_SL1024_.jpg", "LEGO 51515 MINDSTORMS Robot Inventor Robotics Kit, Coding Set for Kids, 5in1 App Remote Control Programmable Interactive Toy", "https://amzn.to/41FUj0J" %}
+{% amazon_media "content/amazon_product_images/71O7fqvyWML._AC_SL1024_.jpg", "LEGO 51515 MINDSTORMS Robot Inventor Robotics Kit, Coding Set for Kids, 5in1 App Remote Control Programmable Interactive Toy", "https://www.amazon.co.uk/Mindstorms-51515-Lego-Toy/dp/B082WD5YV9" %}
     This is the current generation in awesome Lego robot and contraption building kits.
     This toy comes with 4 smart motors, an LED screen, speaker for sounds, a distance sensor,
     colour sensor, 6 axis gyroscope (orientation sensor).
@@ -195,7 +195,7 @@ These items will help you to open up and look inside an RCX. Make sure you don't
 
 (paid links)
 
-{% amazon_media "content/amazon_product_images/81c9LK5TiWL._AC_SX679_.jpg", "iFixit Essential Electronics Toolkit, Basic tool-set with 16 precision bits (4 mm), magnetic screwdriver & opening tools for electronic devices", "https://amzn.to/3P6OguA" %}
+{% amazon_media "content/amazon_product_images/81c9LK5TiWL._AC_SX679_.jpg", "iFixit Essential Electronics Toolkit, Basic tool-set with 16 precision bits (4 mm), magnetic screwdriver & opening tools for electronic devices", "https://www.amazon.co.uk/iFixit-Essential-Electronics-Screwdriver-Electronic/dp/B0964G2Y7S" %}
 This kit contains a lot of the tools you'll need to get the RCX open.
 
 The spudger and flat blade are perfect for levering the case open to get to screws inside.
@@ -205,17 +205,17 @@ There are some very fiddly screws when opening devices like this, nice you've le
 The tweezers are helpful for getting screws back in later too. We like the iFixit tool quality, and their mission in helping people fix and maintain their own devices.
 {% endamazon_media %}
 
-{% amazon_media "content/amazon_product_images/71dkYvW25kL._SX522_.jpg", "DeWALT Safety Goggles DPG82-11D", "https://amzn.to/4gGtX3v" %}
+{% amazon_media "content/amazon_product_images/71dkYvW25kL._SX522_.jpg", "DeWALT Safety Goggles DPG82-11D", "https://www.amazon.co.uk/DeWalt-GOGGLE-Concealer-Goggle-DPG82-11D/dp/B004OTO0OA" %}
 As you pull things like this apart, tiny plastic bits can sometimes ping off, and if you are unlucky, you may get one in the eye - ouch! A reasonable pair of goggles is highly recommended when getting into the innards of any gadgets- because for the extra time, money and inconvenience, none of them outweigh the value of your eyes.
 
 These DeWalt goggles come from a well known brand, and are designed to keep your view clear, because foggy goggles end up over you head and not over your eyes! They are scratch resistant and designed for comfort.
 {% endamazon_media %}
 
-{% amazon_media "content/amazon_product_images/61+M7Z-G-HS._AC_SX679_.jpg", "A positionable desk lamp", "https://amzn.to/3P9iJs8" %}
+{% amazon_media "content/amazon_product_images/61+M7Z-G-HS._AC_SX679_.jpg", "A positionable desk lamp", "https://www.amazon.co.uk/SKYLEO-LED-Desk-Lamp-Clamp/dp/B08HV2JNNN" %}
 A good lamp makes working with these things far easier - otherwise you find yourself holding it closely to your eyes and angling it to the light just to find something. With a good light - you just wont need that. A good thing too - as poor lighting may lead to you taking of goggles as you pry at the fiddly parts. Get a good desk lamp!
 {% endamazon_media %}
 
-{% amazon_media "content/amazon_product_images/71vFRH2IrrL._AC_SX679_.jpg", "An Antistatic Wrist Strap", "https://amzn.to/3BBYUGF" %}
+{% amazon_media "content/amazon_product_images/71vFRH2IrrL._AC_SX679_.jpg", "An Antistatic Wrist Strap", "https://www.amazon.co.uk/TRIXES-Anti-static-Wristband-Wrist-Discharge/dp/B004TQRFPE" %}
 
 While some recommend this, as your contact may cause some devices to malfunction, I rarely, if ever use a wrist strap. You may be carrying a charge - especially if you are wearing woolly jumpers or other static build clothes. However, instead of a strap, tapping on an earthed device may be just as useful.
 

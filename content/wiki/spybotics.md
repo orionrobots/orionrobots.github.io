@@ -6,8 +6,6 @@ date: 2011-03-12 17:41:48
 ---
 These were designed for children to learn about STEM and robotics with [Lego](/wiki/lego.html "The best known construction toy"), in the disguise of secret agent games.
 
-<a href="https://www.amazon.co.uk/dp/B002GXOGNQ" target="_blank"><img border="0" src="https://m.media-amazon.com/images/I/61GH4Iho+ML._AC_SX679_.jpg" ></a>
-
 Being part of the [Lego](/wiki/lego.html "The best known construction toy") [Mindstorms](/wiki/mindstorms.html "A Robotic construction toy system from Lego") range, each set consists of a CD Rom , a Remote, a few pieces and the SpyBotics Programmable Brick.
 
 The robots you can build are fairly interesting and colourful, going under such names as TechnoJaw, GigaMesh, SnapTrax and ShadowStrike. Each set comes with a different coloured remote and P-Brick pair.
@@ -17,6 +15,8 @@ The remote operates in three modes. One is secure mode - which simply sets the c
 The P-Brick is programmed from the PC via a VLL socket in the back - using two half pins to connect it, and a triangle polarity lock. When disconnected- the light can be used for decorative purposes - and often is in the modes on the brick, and the other sensor used as a light sensor.
 
 The P-Brick has two fixed motor outputs, a VLL output, an array of LED outputs, and a two IR outputs. It has a touch sensor input, two IR detectors, and a VLL input. The SpyBotics set can be programmed from MindScript and [NQC](/wiki/nqc.html "Not Quite C - A Lego PBrick Programming Language"). It is also capable of controlling [Lego Manas](/wiki/lego_manas.html "Remote control Lego robot-like kits") and communicating with the [Lego RCX](/wiki/rcx.html "The Lego RCX") as well as other SpyBotics bricks.
+
+<a href="https://www.amazon.co.uk/dp/B002GXOGNQ" target="_blank"><img border="0" src="https://m.media-amazon.com/images/I/61GH4Iho+ML._AC_SX679_.jpg" ></a>
 
 ## Spider robot
 

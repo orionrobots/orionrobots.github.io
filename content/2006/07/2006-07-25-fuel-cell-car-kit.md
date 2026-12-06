@@ -19,17 +19,3 @@ Sadly, it only runs for 4 minutes on a full cell, however, maybe combined with v
 Who knows what the hobbyist community would do with it once they get their hands on such a thing. Fitting the station with a beacon and a docking mechanism could allow the robot to find its own charger, as other battery powered ones do.
 
 Horizon is also selling $50 education fuel cell kits, and hopes to place them in phones and PDA's at some stage in the future.
-
-## The Kit I bought
-
-<a href="https://www.amazon.co.uk/dp/B000YQ4IG2">
-Horizon Hydrocar Fuel Cell Car Kit
-{% img_responsive "content/2006/07/25-fuel-cell-car/horizon-car.png", "Fuel Cell Car Kit" %}
-</a>
-
-## Some Alternatives
-
-<a href="https://www.amazon.co.uk/dp/B01FZ5Y81Q">
-CONSTRUCT & CREATE Salt Water Fuel Cell Engine Car DIY STEM Build Your Own Kit - this is a lot cheaper, and uses salt water as a fuel source.
-{% img_responsive "content/2006/07/25-fuel-cell-car/salt-water-car.jpg", "Salt Water Fuel Cell Car Kit" %}
-</a>
