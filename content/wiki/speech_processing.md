@@ -6,7 +6,7 @@ date: 2006-07-03 11:29:19
 ---
 ## Learning to write speech controlled systems
 
-Danny Staple's [Learn robotics Programming](https://amzn.to/3TmCJrN) includes a chapter on the Mycroft speech recognition system, writing code for a Raspberry Pi interface to control a robot through talking with Python.
+Danny Staple's [Learn Robotics Programming, 3rd Edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575) covers controlling a Raspberry Pi robot by voice with Python, using Vosk for local speech recognition and Piper for speech synthesis.
 
 ## Definition
 
@@ -54,5 +54,5 @@ Industrial robots in dangerous environments should have enough to at least recog
 
 ## Links
 
-- [Learn robotics Programming](https://amzn.to/3TmCJrN)
+- [Learn Robotics Programming, 3rd Edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)
 - <http://en.wikipedia.org/wiki/Speech_recognition> - Wikipedia on Speech Recognition
