@@ -24,7 +24,7 @@ The baud rate could be increased, but having already seen some errors across thi
 
 ![Sending data from a Raspberry Pi Pico on a robot via Bluetooth BLE to a computer](/galleries/raspberry-pi-pico-circuitpython-msg-size.png "The bluetooth BLE use case")
 
-You can build this autonomous low-cost Raspberry Pi Pico robot yourself using [Robotics at Home with Raspberry Pi Pico](https://amzn.to/3ZBxtDr)!
+You can build this autonomous low-cost Raspberry Pi Pico robot yourself using [Robotics at Home with Raspberry Pi Pico](https://www.amazon.co.uk/Robotics-Home-Raspberry-Pico-autonomous-ebook/dp/B0BQN2GZ9W)!
 
 So the other answer is to see what I can fix in software. I can probably use fewer bytes to send the same data, with savings that might be quite significant.
 

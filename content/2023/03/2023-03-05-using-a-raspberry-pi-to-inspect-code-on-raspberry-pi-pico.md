@@ -14,7 +14,7 @@ thumbnail: /galleries/screenshot-2023-03-05-at-11.03.10.png
 ---
 ## Background
 
-The Raspberry Pi Pico robot shown in my soon to be released book "[Robotics at Home with Raspberry Pi Pico](https://amzn.to/3ZlxX0v)" runs the sophisticated Monte Carlo Localisation simulation.
+The Raspberry Pi Pico robot shown in my soon to be released book "[Robotics at Home with Raspberry Pi Pico](https://www.amazon.co.uk/Robotics-Home-Raspberry-Pico-autonomous-ebook/dp/B0BQN2GZ9W)" runs the sophisticated Monte Carlo Localisation simulation.
 This can produce a lot of data very quickly.
 
 There's a component to visualise this data with matplotlib on a PC.
