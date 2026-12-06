@@ -44,6 +44,8 @@ In addition to the default programming language, XCode, the RCX could be program
 
 The Lego RCX is no longer available, but there are many books on the subject worth reading, as well as accessories, and even some to allow the newer NXT controller to be used with kit from the RCX generation.
 
+(paid links)
+
 {% amazon_media "/amazon_product_images/51WPUFfE3BL.jpg", "Classic Lego Mindstorms Projects and Software Tools: Award-Winning Designs from Master Builders", "https://amzn.to/3VQk0rG" %}
     Stacked with ideas to get more from an RCX kit with concepts that translate to later revisions and other Lego kits.
 {% endamazon_media %}
@@ -190,6 +192,8 @@ That said, you may wish to wear an anti static band to reduce your the low chanc
 ### Tools and Items recommended For Opening The RCX
 
 These items will help you to open up and look inside an RCX. Make sure you don't skimp on the tools, or the safety gear.
+
+(paid links)
 
 {% amazon_media "content/amazon_product_images/81c9LK5TiWL._AC_SX679_.jpg", "iFixit Essential Electronics Toolkit, Basic tool-set with 16 precision bits (4 mm), magnetic screwdriver & opening tools for electronic devices", "https://amzn.to/3P6OguA" %}
 This kit contains a lot of the tools you'll need to get the RCX open.

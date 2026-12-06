@@ -37,7 +37,7 @@ Although we will take measures internally to prevent such occurrences, the conte
 
 We will not ask for or disclose any other personal information from any reader or user.
 
-We use Google search, which provides a search box and may show ads in its results.
+Orionrobots.co.uk is a participant in the Amazon Europe S.à r.l. Associates Programme, an affiliate advertising programme designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.co.uk. We also participate in Google ad bars and Google search providing both ad revenue and a search box.
 
 The advertising should be relevant to the article being read - if a user finds adverts on the site that are completely inappropriate, please contact us and we will investigate - we have already taken steps to ensure certain ad campaigns on Google Ads will never be shown here.
 

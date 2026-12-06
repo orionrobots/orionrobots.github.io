@@ -16,7 +16,7 @@ Many people at the talk had questions, and wanted further information about what
 
 Some resources, and contact information about myself, and the coder dojo's (which many people seemed interested in).
 
-First the book: Learn Robotics Programming, by Danny Staple - <https://www.amazon.co.uk/Learn-Robotics-Programming-autonomous-Raspberry/dp/1789340748/ref=sr_1_1?ie=UTF8&qid=1547801501&sr=8-1&keywords=learn+robotics+programming>.
+First the book: Learn Robotics Programming, by Danny Staple - <https://www.amazon.co.uk/dp/1789340748>.
 
 My youtube channel: <https://www.youtube.com/orionrobots>
 

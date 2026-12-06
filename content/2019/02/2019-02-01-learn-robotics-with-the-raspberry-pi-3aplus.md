@@ -37,6 +37,8 @@ The Raspberry Pi 3a+ is definitely my new recommendation for building a robot, a
 
 ### About The Book
 
+(paid links)
+
 <div style="float: left; margin-right: 8px"><a href="https://amzn.to/2RZqPIy" class="pull-left" target="_blank">
 {% img_responsive "galleries/book_covers/B11057-learn-robotics-programming-1st-ed.png", "Learn Robotics Programming" %}
 </a></div>

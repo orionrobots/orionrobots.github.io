@@ -4,7 +4,7 @@ date: 2026-07-14
 tags: [3d printing]
 thumbnail: unitak-enclosure-frame-damage.jpg
 ---
-My 3d printer has an enclosure, from [Unitak](https://www.amazon.co.uk/Enclosure-Protective-Compatible-Fireproof-Temperature-825/dp/B0DKBYQ4GS).
+My 3d printer has an enclosure, from [Unitak](https://www.amazon.co.uk/dp/B0DKBYQ4GS).
 
 It helps in a number of ways:
 - Keeping dust off the printer

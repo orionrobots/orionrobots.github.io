@@ -4,7 +4,7 @@ tags: [robotics, piwars, piwars 2019, 3d printing, usb battery, fusion360, raspb
 title: 3D Printed Holder For The PiWars USB Battery
 layout: post
 ---
-I've finally designed a USB Battery mount for my PiWars 2019 robot. I designed the mount in Fusion 360, and this is the first iteration that I can 3D print.
+I've finally designed a USB Battery mount for my PiWars 2019 robot. I designed the mount in Fusion 360, and this is the first iteration that I can 3D print. This article contains paid links.
 
 ![The USB Battery Compartment For My PiWars 2019 Robot](/galleries/2019/02/14-printable-usb-battery-holder/chassis-assembly-v67.png){:class="img-fluid"}
 
@@ -24,6 +24,8 @@ I've not posted much yet about my piwars robots, but in last years event, my rob
 I resolved to get these problems fixed. Sure, there were code bugs, but I could fix those on the day. These kind of hardware failures were a significant problem and threatened to cause corruption to the SD card or a robot that wouldn't come back. They were top priorities in my list of things to do better next year. The batteries were based on 2 sets a 4xAA batteries in a series configuration, which I'd tucked into the back of the robot, and held in by a lip of plastic, and later a bit of gaffer tape.
 
 ## Writing a book
+
+(paid links)
 
 Last year, after Piwars I wrote the book [Learn Robotics Programming](https://amzn.to/2IqrMFA), and in this I recommended a strategy using two sets of batteries. This meant that power for the Raspberry Pi, logic and sensors came from one battery pack, and power for the motors and LED's from another.
 
@@ -120,11 +122,11 @@ These printed great a second time, but I'd not factored in much in the tolerance
 
 This was merely a matter of adjusting the size of the slots. This time, the model printed first time. The nuts slid correctly into place. The guides are bolted on, although I wasn't able to get the smaller M2.5 nuts in.
 
-This design fits correctly and the battery is now held firmly. I used [M3 split washers](https://amzn.to/2Ega4An) to provide some springiness to hold the clips on the end tightly, but with some movement. This gives the battery a quick release mechanism for charging. To stop this coming loose, I used a dab of [thread locking glue](https://amzn.to/2Iinz6s).
+This design fits correctly and the battery is now held firmly. I used [M3 split washers (paid link)](https://amzn.to/2Ega4An) to provide some springiness to hold the clips on the end tightly, but with some movement. This gives the battery a quick release mechanism for charging. To stop this coming loose, I used a dab of [thread locking glue (paid link)](https://amzn.to/2Iinz6s).
 
 The models:
 
 * [The Battery Guide](https://a360.co/2SIWC0P) - this is one side, but it can be mirrored. Designed to be bolted under the side plates, with longer M3 bolts, with the M3 nuts pushed into the slots. Print the body, and the clip as separate models.
-* [The Anker Battery](https://a360.co/2DO2lYV) - this is a model for [the power bank](https://amzn.to/2V4TVmH).
+* [The Anker Battery](https://a360.co/2DO2lYV) - this is a model for [the power bank (paid link)](https://amzn.to/2V4TVmH).
 
 The next task, for another day, will be the AA batteries.

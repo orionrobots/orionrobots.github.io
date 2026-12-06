@@ -20,7 +20,7 @@ description: "Joining a Learn Robotics Programming 3rd edition robot to a Tailsc
 
 The pyinfra script, `.env.json` template, and its own README live in the
 [`tailscale_integration/` folder](https://github.com/PacktPublishing/Learn-Robotics-Programming-3rd-edition/tree/main/tailscale_integration)
-of the [Learn Robotics Programming, 3rd Edition](https://www.amazon.com/Learn-Robotics-Programming-cutting-edge-Raspberry/dp/1803246987/)
+of the [Learn Robotics Programming, 3rd Edition](https://www.amazon.com/dp/1803246987)
 repo.
 
 From the repo root, with the robot already set up for pyinfra access
@@ -258,8 +258,8 @@ rather than debugging a robot stuck in an unknown, half-set-up state.
 ## Get a robot like this
 
 This integration targets the robot built in
-[Learn Robotics Programming, 3rd Edition](https://www.amazon.com/Learn-Robotics-Programming-cutting-edge-Raspberry/dp/1803246987/) —
+[Learn Robotics Programming, 3rd Edition](https://www.amazon.com/dp/1803246987) —
 build smart robot behaviours, learn PID, MQTT, camera and IMU sensor
 fusion, and more, all on Raspberry Pi.
 
-<a href="https://www.amazon.com/Learn-Robotics-Programming-cutting-edge-Raspberry/dp/1803246987/" title="Learn Robotics Programming, 3rd Edition">{% img_responsive "content/2026/08/17-tidying-up-with-hook-and-loop-cable-ties/hook-and-loop-cable-ties-robot.jpg", "The Learn Robotics Programming 3rd edition robot" %}</a>
+<a href="https://www.amazon.com/dp/1803246987" title="Learn Robotics Programming, 3rd Edition">{% img_responsive "content/2026/08/17-tidying-up-with-hook-and-loop-cable-ties/hook-and-loop-cable-ties-robot.jpg", "The Learn Robotics Programming 3rd edition robot" %}</a>

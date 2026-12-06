@@ -11,7 +11,7 @@ The motor control and IO board is a [4tronix 4duino Pro](https://4tronix.co.uk/b
 
 The 4duino pro roughly follows the outline of the Arduino Uno, so I'd built this back in 2019 using a protoshield variant from GikFun.
 
-The is the board from [GikFun Protoype Shield DIY kit](https://www.amazon.co.uk/dp/B00Q9YB7PI/ref=pe_3187911_185740111_TE_item) with my customisation. The following image shows this board on the robot, it's loose since I had to take it off to inspect below the board:
+The is the board from [GikFun Protoype Shield DIY kit](https://www.amazon.co.uk/dp/B00Q9YB7PI) with my customisation. The following image shows this board on the robot, it's loose since I had to take it off to inspect below the board:
 
 {% image "galleries/2023/piwars-robot-info/arduino-protoboard-loose-on-robot.JPG","Arduino protoboard loose on the robot", "720, 940, 1140" %}
 

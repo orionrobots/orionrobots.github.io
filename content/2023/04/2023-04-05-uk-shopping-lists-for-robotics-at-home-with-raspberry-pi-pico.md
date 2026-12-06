@@ -10,7 +10,7 @@ tags:
 ---
 If you are based in the UK here is an item shopping list suitable for building a robot as shown in the [Robotics at Home with Raspberry Pi Pico book](https://packt.link/5swS2). These are made using ThePiHut, a reputable UK electronics vendor with a broad selection and Amazon. You could definitely find parts cheaper on eBay or Alibaba, however you will have longer lead times and the quality will vary.
 
-Some parts have already been adapted to newer versions in this list.
+Some parts have already been adapted to newer versions in this list. Note that Amazon links on this page are paid.
 
 Robot parts:
 
@@ -45,18 +45,18 @@ The next thing you will need are tools. You may also already have these in your 
 
 | Item | Cost   | Count         | Total   |          |
 | ---- | ------ | ------------- | ------- | -------- |
-| [Acrylic sheet cutter](https://www.amazon.co.uk/Acrylic-Plexiglass-Convenient-Use-One-blades/dp/B08Y7RZ1WD) | £9.69  | 1             | £9.69  |          |
-| [Cutting mat](https://www.amazon.co.uk/ANSIO-Double-Healing-Cutting-Imperial/dp/B00RO1CD9O) | £8.49  | 1             | £8.49  |          |
-| [Try Square, metal](https://www.amazon.co.uk/Starrett-K53M-300-S-Try-Square/dp/B00RD59PNS) | £4.99  | 1             | £4.99  |          |
+| [Acrylic sheet cutter](https://www.amazon.co.uk/dp/B08Y7RZ1WD) | £9.69  | 1             | £9.69  |          |
+| [Cutting mat](https://www.amazon.co.uk/dp/B00RO1CD9O) | £8.49  | 1             | £8.49  |          |
+| [Try Square, metal](https://www.amazon.co.uk/dp/B00RD59PNS) | £4.99  | 1             | £4.99  |          |
 | Metric Metal ruler min 200mm - Covered by the above item                                                             |        |               |        |          |
-| [Sandpaper selection](https://www.amazon.co.uk/Pack-Sand-Paper-Sheets-Sandpaper/dp/B09MMJWF13) | £5.65  | 1             | £5.65  |          |
+| [Sandpaper selection](https://www.amazon.co.uk/dp/B09MMJWF13) | £5.65  | 1             | £5.65  |          |
 | [Temperature controlled soldering iron](https://amzn.to/3YYcZV9) | £15.99 | 1             | £15.99 |          |
 | Soldering iron stand - Covered by the above item |        | 1             | |          |
 | [Brass wool soldering tip cleaner (optional)](https://amzn.to/41nhB8X) | £4.95  | 1             | £4.95  |          |
 | Some solder (60-40 or lead free flux core) - Covered by the iron |        | 1             |   |          |
-| [Pin vice drill, with 2mm and 3mm bits](https://www.amazon.co.uk/Precision-Hobby-Drill-Drilling-Pieces/dp/B07WM26KSF) | £8.99  | 1             | £8.99  |          |
+| [Pin vice drill, with 2mm and 3mm bits](https://www.amazon.co.uk/dp/B07WM26KSF) | £8.99  | 1             | £8.99  |          |
 | [Precision Metric wrench set - tiny type](https://amzn.to/3EyWkPW) | £8.96  | 1             | £8.96  |          |
-| [Screwdrivers: Philips PH0, Ph1 and flat bladed 2mm/3mm](https://www.amazon.co.uk/Rolson-28882-Screwdriver-Set-Pieces/dp/B00JITIPFG)| £17.87 | 1             | £17.87 |          |
+| [Screwdrivers: Philips PH0, Ph1 and flat bladed 2mm/3mm](https://www.amazon.co.uk/dp/B00JITIPFG)| £17.87 | 1             | £17.87 |          |
 | [USB Micro Cable](https://thepihut.com/products/usb-to-micro-usb-cable-0-5m?variant=37979679293635) | £2.50  | 1             | £2.50  | Subtotal |
 |                                                                    |        | Section total | £88.08 | £259.43  |
 

@@ -72,6 +72,6 @@ You can find **Learn Robotics Programming, 3rd Edition** here:
 
 [Packt](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803246987)
 
-[Amazon](https://www.amazon.com/Learn-Robotics-Programming-cutting-edge-Raspberry/dp/1803246987/)
+[Amazon](https://www.amazon.com/dp/1803246987)
 
 I am really looking forward to seeing what people build with it.

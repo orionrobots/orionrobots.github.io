@@ -23,7 +23,7 @@ The complexity for Tristar wheels is handled in the mechanical linkage of the le
 
 ![Doug Carlsons TriStar wheel design](/galleries/gallery-1-common-images/431-tristar-wheel-model.jpg)
 
-The mechanical linkage is a set of gears, including slip gears which when powered will drive the leaf wheels until they cannot move and then power will go to turning the metawheel instead - an additional differential may be required to distribute the rotation between the leaf wheels and meta-wheel. The image above (courtesy of [Doug Carlson](https://amzn.to/38tHYRs) demonstrates one possible [Lego](/wiki/lego "The best known construction toy") implementation. Note that the differential gear is used instead of slip gears.
+The mechanical linkage is a set of gears, including slip gears which when powered will drive the leaf wheels until they cannot move and then power will go to turning the metawheel instead - an additional differential may be required to distribute the rotation between the leaf wheels and meta-wheel. The image above (courtesy of [Doug Carlson (paid link)](https://amzn.to/38tHYRs) demonstrates one possible [Lego](/wiki/lego "The best known construction toy") implementation. Note that the differential gear is used instead of slip gears.
 
 ![Lego Technic tristar wheel vehicle](/galleries/gallery-1-common-images/433-tri3b_scaled.jpg)
 
@@ -35,7 +35,7 @@ This image shows Tristar wheels being used in a complete vehicle. It was also cr
 - They are also a concept part of the patented Lockheed TerraStar, an amphibious vehicle using a similar wheel arrangement.
 - A basic form of this is used in the [Lego](/wiki/lego.html "The best known construction toy") SpyBotics GigaMesh robot - but on this each individual leaf wheel is static(they do not move). In normal operation, the leaf wheels will roll until an object is encountered.
 
-- They are mentioned in ["The Robot Builder's Bonanza" by Gordon McComb](http://www.amazon.co.uk/gp/product/0830628002?ie=UTF8&tag=orionrobots-21&linkCode=as2&camp=1634&creative=6738&creativeASIN=0830628002).
+- They are mentioned in ["The Robot Builder's Bonanza" by Gordon McComb](https://www.amazon.co.uk/dp/0830628002).
 - [James Jessiman](/wiki/james_jessiman.html "James Jessiman") refined other [Lego](/wiki/lego.html) builders designs on TriStar wheels in December 1995.
 
 ## Links

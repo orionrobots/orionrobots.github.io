@@ -111,7 +111,7 @@ This was nearly fully assembled. However, Danny did not have any remaining M2.5 
 
 {%img_responsive "content/2024/02/25/cover-plate-assembled.jpeg", "The assembled attachment plate" %}
 
-Danny ordered [M2/M2.5/M3 countersunk bolts with nuts](https://amzn.to/3SN6hiQ) via Amazon.
+Danny ordered [M2/M2.5/M3 countersunk bolts with nuts (paid link)](https://amzn.to/3SN6hiQ) via Amazon.
 
 ## Next steps
 
