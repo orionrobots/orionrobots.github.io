@@ -1,5 +1,5 @@
 ---
-tags: [robots, robotics, robot building, 
+tags: [robots, robotics, robot building,
     raspberry pi, raspberry pi robotics, piwars, 4tronix, piconzero]
 title: Piwars 2018 Robot Status update - the excavator chassis
 date: 2018-02-26
@@ -35,14 +35,12 @@ Danny had a bit of a brainwave. One of the previous builds Danny had made was Ta
 
 {% include youtube_responsive, src:"https://www.youtube.com/embed/6BK1TG_CZkQ" %}
 
-A brief interlude - Helena finds Danny's naming rather hilarious - Skittlebot, Tankbot and Armbot - so this new robot may yet need a new name. She wasn't keen on MeerkatBot either. Btu we digress, back to the idea.
+A brief interlude - Helena finds Danny's naming rather hilarious - Skittlebot, Tankbot and Armbot - so this new robot may yet need a new name. She wasn't keen on MeerkatBot either. But we digress, back to the idea.
 
 Danny's idea was to buy a larger tracked RC toy cheaply from the internet, and modify that.
 
-(paid links)
-{% amazon_media "content/amazon_product_images/71Gt7tTXwUL._AC_SX679_-rc-excavator.jpg", "7-Channel Remote Control Excavator Toy", "http://amzn.to/2EVvPDy" %}
+![RC Excavator Toy](content/amazon_product_images/71Gt7tTXwUL._AC_SX679_-rc-excavator.jpg)
 His choice was this RC Excavator - it had RC, motors, tank tracks. It was definitely looking like it would do the business, but wasn't too expensive to feel bad about tearing it apart to make something else.
-{% endamazon_media %}
 
 Each set of tracks is independently controlled from the two sticks, the Turntable can be turned, and an additional function makes the buckets move. There are lights that move in response to the actions, and the remote makes sound effects (this is quickly a bit annoying).
 

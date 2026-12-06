@@ -31,29 +31,27 @@ You can find the code for this on [Github](https://github.com/orionrobots/esp826
 
 ## Materials
 
-(paid links)
-
-{% amazon_media "content/amazon_product_images/71xwW9M8cJL._AC_SX679_.jpg", "2-Axis analog joystick", "https://amzn.to/4068MSd" %}
+{% amazon_media "content/amazon_product_images/71xwW9M8cJL._AC_SX679_.jpg", "2-Axis analog joystick", "https://www.amazon.co.uk/WINGONEER-Joystick-Controller-Dual-axis-Breakout/dp/B06WRRKS9G" %}
 For this project, you'll need a game controller analog stick electronics module. Each axis is a potentiometer, and there's a digital switch too. This is a common module for DIY electronics projects.
 {% endamazon_media %}
 
-{% amazon_media "content/amazon_product_images/81T+FkXKJ4L._SX522_.jpg", "A NodeMCU ESP8266", "https://amzn.to/3VRYjrc" %}
+{% amazon_media "content/amazon_product_images/81T+FkXKJ4L._SX522_.jpg", "A NodeMCU ESP8266", "https://www.amazon.co.uk/AZDelivery-NodeMcu-ESP8266-Development-including/dp/B06Y1ZPNMS" %}
 A NodeMCU ESP8266 development board. This is a microcontroller board with built-in WiFi. It's a great choice for IoT projects and robotics.
 {% endamazon_media %}
 
-{% amazon_media "content/amazon_product_images/71HIII3iAHS._SX522_.jpg", "A solderless breadboard with jumper wires", "https://amzn.to/3ZP4uxh" %}
-This project needs a breadboard, and some wires. 
+{% amazon_media "content/amazon_product_images/71HIII3iAHS._SX522_.jpg", "A solderless breadboard with jumper wires", "https://www.amazon.co.uk/BOJACK-Breadboard-Solderless-Points-Flexible/dp/B0B18CZ541" %}
+This project needs a breadboard, and some wires.
 
 This kit includes a bunch of breadboards and the wires. IF you are getting started in making electronics, you will need some breadboard handy.
 
 The nice thing here is you do not need soldering skills, and you can easily change your mind about your circuit, or use the same components to try other circuits while you are experimenting and learning.
 {% endamazon_media %}
 
-{% amazon_media "content/amazon_product_images/81vmFMTw01S._AC_SX679_.jpg", "A selection of transistors - 10 values", "https://amzn.to/4gsT7SZ" %}
+{% amazon_media "content/amazon_product_images/81vmFMTw01S._AC_SX679_.jpg", "A selection of transistors - 10 values", "https://www.amazon.co.uk/BOJACK-General-Purpose-Transistors-Assortment/dp/B07T2VBBLV" %}
 This project needs A couple of transistors - I used 2N3904's, but any NPN transistor will do. A selection box may be a good idea if you are starting the hobby.
 {% endamazon_media %}
 
-{% amazon_media "content/amazon_product_images/71uBje2koeS._SX522_.jpg", "Two 2.2k resistors", "https://amzn.to/403EzTX" %}
+{% amazon_media "content/amazon_product_images/71uBje2koeS._SX522_.jpg", "Two 2.2k resistors", "https://www.amazon.co.uk/BOJACK-Values-Resistor-Resistors-Assortment/dp/B08FD1XVL6" %}
 this project needs  2 x 2.2k ohm resistors. Pictured is a selection box. Again, if you are getting started, a selection of resistors is a must.
 {% endamazon_media %}
 
