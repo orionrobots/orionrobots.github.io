@@ -25,9 +25,7 @@ I resolved to get these problems fixed. Sure, there were code bugs, but I could 
 
 ## Writing a book
 
-(paid links)
-
-Last year, after Piwars I wrote the book [Learn Robotics Programming](https://amzn.to/2IqrMFA), and in this I recommended a strategy using two sets of batteries. This meant that power for the Raspberry Pi, logic and sensors came from one battery pack, and power for the motors and LED's from another.
+Last year, after Piwars I wrote the book [Learn Robotics Programming](https://www.amazon.co.uk/Learn-Robotics-Programming-autonomous-Raspberry/dp/1789340748), and in this I recommended a strategy using two sets of batteries. This meant that power for the Raspberry Pi, logic and sensors came from one battery pack, and power for the motors and LED's from another.
 
 For this I used a USB power supply (portable phone charger) for the Pi, it's already a nice regulated 5v, it's rechargeable from a USB mains adaptor with built-in safety circuits. These are quite easy to use with the Raspberry Pi and make a lot of sense. Very convenient.
 
