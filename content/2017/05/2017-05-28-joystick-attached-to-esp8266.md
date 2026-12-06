@@ -31,8 +31,6 @@ You can find the code for this on [Github](https://github.com/orionrobots/esp826
 
 ## Materials
 
-(paid links)
-
 {% amazon_media "content/amazon_product_images/71xwW9M8cJL._AC_SX679_.jpg", "2-Axis analog joystick", "https://amzn.to/4068MSd" %}
 For this project, you'll need a game controller analog stick electronics module. Each axis is a potentiometer, and there's a digital switch too. This is a common module for DIY electronics projects.
 {% endamazon_media %}
