@@ -27,6 +27,4 @@ Smart behaviors built include:
 
 The book also shows experience while working with robotics, like ensuring the code is backed up and versioned, taking time to design and plan a little (measure twice, cut once), building incrementally on working systems, and where to go next to continue a robot building journey.
 
-(paid links)
-
 The book can be purchased at [Amazon](https://www.amazon.co.uk/Learn-Robotics-Programming-autonomous-Raspberry/dp/1789340748), [Packt](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575), [Foyles](https://www.foyles.co.uk/witem/computing-it/learn-robotics-programming-build-and-co,danny-staple-9781789340747) and [Waterstones](https://www.waterstones.com/book/learn-robotics-programming/danny-staple/9781789340747).

@@ -16,7 +16,7 @@ tags:
 - robot programming
 title: Learn Robotics Programming 2nd Edition - Hardware Shopping List
 ---
-The second edition of Learn Robotics Programming is now for sale (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)). This list is for the second edition robot; the third edition uses different hardware. Readers have been asking for a shopping list for this book. This is for the robot hardware components. I can follow up with a tools article if necessary. This article has paid links.
+The second edition of Learn Robotics Programming is now for sale (now in its [3rd edition](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575)). This list is for the second edition robot; the third edition uses different hardware. Readers have been asking for a shopping list for this book. This is for the robot hardware components. I can follow up with a tools article if necessary.
 
 I'll try to pick outlets that ship internationally, although I am aware that many countries may have local vendors that can get far better deals. Let me know.
 
