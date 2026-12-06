@@ -25,7 +25,7 @@ You cannot directly connect the Raspberry Pi to motors, so a motor control board
 The Picon Zero is such a motor control hat.
 The block diagram in the section "Connecting the motors to the Raspberry Pi" illustrates this well.
 
-<a href="https://amzn.to/3YKLOQd"><img src="https://m.media-amazon.com/images/I/61l7TtwGfTL._AC_SX679_.jpg" width="200px" height="200px" alt="Picon Zero Motor Controller for Raspberry Pi">4tronix Picon Zero v1.3 Intelligent Robotics Controller Board for Raspberry Pi (paid link)</a>
+<a href="https://www.amazon.co.uk/4tronix-Intelligent-Robotics-Controller-Raspberry/dp/B01E8MXQWY"><img src="https://m.media-amazon.com/images/I/61l7TtwGfTL._AC_SX679_.jpg" width="200px" height="200px" alt="Picon Zero Motor Controller for Raspberry Pi">4tronix Picon Zero v1.3 Intelligent Robotics Controller Board for Raspberry Pi</a>
 
 ## Physical Connection
 

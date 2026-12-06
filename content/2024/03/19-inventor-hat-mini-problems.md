@@ -56,7 +56,7 @@ I'd like to keep an eye on this problem, and I may have a few ways to do so:
 1. The Raspberry Pi has sensors, which could indicate low voltage.
 2. The Inventor Hat Mini also has sensors for voltage and current, which I could monitor.
 3. I could use a multimeter, but this is tricky inline with a USB power supply.
-4. I have a [USB-C power tester](https://amzn.to/3TKZXdH) that I could put between the power supply and the Raspberry Pi to see what is going on.
+4. I have a [USB-C power tester](https://www.amazon.co.uk/YOJOCK-Voltmeter-Capacity-Temperature-Detector/dp/B09Z2XF4Z6) that I could put between the power supply and the Raspberry Pi to see what is going on.
 
 The 4th option is the easiest with an external supply, but I'll need a longer cable to try it on battery power. I'll rule out option 3 for now. Options 1 and 2 could be made as additional MQTT sensors, and I could use the phone app or [mqttgui](https://github.com/EdJoPaTo/mqttui) to monitor them.
 

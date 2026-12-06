@@ -34,16 +34,16 @@ I gave Mini_orionrobots the Pico, some breadboard, and showed her a selection of
 
 ![Materials - Pico, breadboard, speaker](/galleries/2021-03-06-raspberry-pi-pico-tones-with-helena/stuff-we-used-oscilloscope-raspberry-pi-pico.jpg)
 
-The materials we used today were (Amazon links are paid):
+The materials we used today were:
 
 * [A Raspberry Pi Pico](https://thepihut.com/collections/featured-products/products/raspberry-pi-pico) with headers soldered on, and MicroPython on board.
 * [USB micro cable](https://thepihut.com/products/usb-to-micro-usb-cable-0-5m)
-* [A breadboard](https://amzn.to/3rwPBxv)
-* [A tiny beeper/piezo speaker](https://amzn.to/30ssPLb)
+* [A breadboard](https://thepihut.com/products/full-sized-breadboard)
+* [A tiny beeper/piezo speaker](https://thepihut.com/products/piezo-buzzer)
 * [4 male to male jump wires](https://thepihut.com/products/breadboarding-wire-bundle)
 * ["Get Started with MicroPython with on Raspberry Pi Pico"](https://thepihut.com/products/get-started-with-micropython-on-raspberry-pi-pico)
-* [A Digital Storage Oscilloscope](https://amzn.to/3cf0y04) - I used a Rigol DS1052E
-* [An oscilloscope probe with croc clip and spring clip](https://amzn.to/3l4Kdz1)
+* [A Digital Storage Oscilloscope](https://www.amazon.co.uk/OWON-Oscilloscope-2-Channel-Oscilloscopes-Bandwidth/dp/B07TCF1BNP) - I used a Rigol DS1052E
+* [An oscilloscope probe with croc clip and spring clip](https://www.amazon.co.uk/Cleqee-Oscilloscope-Alligator-Crocodile-Minigrabber/dp/B08G7DP5F5)
 * A Laptop with [Thonny](https://thonny.org/) installed
 
 Awesome - lets do this!

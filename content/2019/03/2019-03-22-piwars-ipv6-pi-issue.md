@@ -6,7 +6,7 @@ layout: post
 ---
 I am now in the final days before my PiWar 2019 journey, where I will be a reserve for the competition with my robot.
 
-The robot is mostly build - with a couple of 3D printed parts remaining, and a bunch of code remaining. I've been largely basing my code on things I wrote for [Learn Robotics Programming](https://www.amazon.co.uk/Learn-Robotics-Programming-autonomous-Raspberry-ebook/dp/B07DT9R42B/ref=as_li_ss_il?ie=UTF8&linkCode=li1&tag=orionrobots-21&linkId=4f408506c16858434100eba00eb4f647&language=en_GB) with some enhancements and adapting the robot layer for my robots specific hardware. The code in the book has been designed to make that possible.
+The robot is mostly build - with a couple of 3D printed parts remaining, and a bunch of code remaining. I've been largely basing my code on things I wrote for [Learn Robotics Programming](https://www.amazon.co.uk/dp/B07DT9R42B) with some enhancements and adapting the robot layer for my robots specific hardware. The code in the book has been designed to make that possible.
 
 One part of this was to go and install something that required an update.  Now, to update Raspbian, after sshing in, there are some specific commands:
 

@@ -20,16 +20,12 @@ Who knows what the hobbyist community would do with it once they get their hands
 
 Horizon is also selling $50 education fuel cell kits, and hopes to place them in phones and PDA's at some stage in the future.
 
-## The Kit I bought
+## The kit I bought
 
-<a href="https://www.amazon.co.uk/CEBEKIT-FCJJ-20-cebekit-Horizon-Hydrocar/dp/B000YQ4IG2?crid=256DOB3KNQPWF&dib=eyJ2IjoiMSJ9.Jbu38hSSDGTCiYcyO-zYIQ.A-aT5KWsjKY1QoJsKjd1-TK1V_X0SiPnHC34v-c3CRs&dib_tag=se&keywords=B000YQ4IG2&nsdOptOutParam=true&qid=1729600179&sprefix=b000yq4ig2%2Caps%2C88&sr=8-1&ufe=app_do%3Aamzn1.fos.d11e5925-8655-4946-ae2d-1a23abeb136b&linkCode=ll1&tag=orionrobots-21&linkId=b7bcc919d4b9f84fedd1f4d588b78de5&language=en_GB&ref_=as_li_ss_tl">
-Horizon Hydrocar Fuel Cell Car Kit (paid link)
-{% img_responsive "content/2006/07/25-fuel-cell-car/horizon-car.png", "Fuel Cell Car Kit" %}
-</a>
+{% img_responsive "content/2006/07/25-fuel-cell-car/horizon-car.png", "Horizon Hydrocar fuel cell car kit" %}
 
-## Some Alternatives
+## A cheaper alternative
 
-<a href="https://www.amazon.co.uk/Source-Salt-Water-Engine-Educational/dp/B01FZ5Y81Q?crid=173HT4HUG2I4L&dib=eyJ2IjoiMSJ9.P6YaCMVf1PujkuKuhMZv0Q.4m3pzN6JYwgJpELUNW5veHEzi7vSXlNztZYLoVbcneM&dib_tag=se&keywords=B01FZ5Y81Q&nsdOptOutParam=true&qid=1729616725&sprefix=b01fz5y81q%2Caps%2C76&sr=8-1&linkCode=ll1&tag=orionrobots-21&linkId=1c2c1902b86b04790fea62a0f1c0e3d7&language=en_GB&ref_=as_li_ss_tl">
-CONSTRUCT & CREATE Salt Water Fuel Cell Engine Car DIY STEM Build Your Own Kit - this is a lot cheaper, and uses salt water as a fuel source. (paid link)
-{% img_responsive "content/2006/07/25-fuel-cell-car/salt-water-car.jpg", "Salt Water Fuel Cell Car Kit" %}
-</a>
+A salt water fuel cell car kit is a lot cheaper, and uses salt water as a fuel source.
+
+{% img_responsive "content/2006/07/25-fuel-cell-car/salt-water-car.jpg", "Salt water fuel cell car kit" %}

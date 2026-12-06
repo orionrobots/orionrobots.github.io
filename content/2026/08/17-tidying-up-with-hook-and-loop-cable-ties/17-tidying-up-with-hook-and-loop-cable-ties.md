@@ -24,7 +24,7 @@ There are a few uses for these ties.
 
 {% img_responsive "hook-and-loop-cable-tie-closeup.jpg", "Closeup of a hook and loop cable tie wrapped around a bundle of wires" %}
 
-All of these have been used in my [Learn Robotics Programming 3rd edition](https://www.amazon.com/Learn-Robotics-Programming-cutting-edge-Raspberry/dp/1803246987/) robot.
+All of these have been used in my [Learn Robotics Programming 3rd edition](https://www.amazon.com/dp/1803246987) robot.
 
 ## Hook and loop cable ties are handy for a few reasons
 

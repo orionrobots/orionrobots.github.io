@@ -8,7 +8,7 @@ There is currently a 27% discount on the print edition of Learn Robotics Program
 
 If you have been thinking about getting a copy, this is a good moment:
 
-<https://www.amazon.com/dp/1803246987/>
+<https://www.amazon.com/dp/1803246987>
 
 This edition is a major rebuild of the robot and the book. It is still a practical Raspberry Pi and Python robot build, but the project has moved a long way from the previous edition.
 

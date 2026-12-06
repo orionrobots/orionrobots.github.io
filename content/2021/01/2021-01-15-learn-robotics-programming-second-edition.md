@@ -41,6 +41,6 @@ All done in python 3 on the Raspberry Pi.
 Build a voice agent to control the robot. Interact using an #OpenCV enabled camera for face recognition, colored object tracking and line following.
 
 * Order the latest (3rd) edition: <https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575>
-* UK: <https://www.amazon.co.uk/Learn-Robotics.../dp/1839218800>
+* UK: <https://www.amazon.co.uk/dp/1839218800>
 * [Video Announcement](https://www.youtube.com/watch?v=wCL8LrQ8RcA)
 * [Learn Robotics Programming Hardware List](/2021/02/19/hardware-shopping-list-2nd-ed)

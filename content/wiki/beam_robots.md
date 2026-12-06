@@ -21,10 +21,6 @@ Some people like the idea of taking the BEAM principles, and creating a [Horse A
 
 ## Junkbots, Bugbots and Bots on Wheels: Building Simple Robots with BEAM Technology
 
-(paid links)
-
-[Junkbots, Bugbots and Bots on Wheels: Building Simple Robots with BEAM Technology](https://amzn.to/48vRDUH)
-
 Dave Hrynkiw, Mark W. Tilden
 
 This book is an excellent starting guide for building BEAM robots at home, and anybody intending to build these robots should have Junkbots on their shelf.

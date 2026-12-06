@@ -7,7 +7,7 @@ description: "Your Raspberry Pi robot has stopped doing its job. Use systemctl t
 ---
 Your robot has stopped. Maybe the wheels won't turn, or it won't talk back to you, and there's nothing on it that says why.
 
-In the robot from [Learn Robotics Programming, 3rd Edition](https://www.amazon.com/Learn-Robotics-Programming-cutting-edge-Raspberry/dp/1803246987/), each behaviour is its own service running on the Raspberry Pi. There's also a safety mechanism: when some services fail, the MQTT last-will sends a stop signal to halt the robot. That's what you want from a robot with motors, but it leaves a question: **which service has failed, and why?**
+In the robot from [Learn Robotics Programming, 3rd Edition](https://www.amazon.com/dp/1803246987), each behaviour is its own service running on the Raspberry Pi. There's also a safety mechanism: when some services fail, the MQTT last-will sends a stop signal to halt the robot. That's what you want from a robot with motors, but it leaves a question: **which service has failed, and why?**
 
 The tool for this is `systemctl`. It's the entry point for diagnosing and controlling services on a robot, or on any systemd based Linux machine. This article shows you how to use it to check on services, start and stop them, and work out what went wrong.
 
@@ -286,7 +286,7 @@ enabled
 
 ## Get a robot like this
 
-These services come from the robot built in [Learn Robotics Programming, 3rd Edition](https://www.amazon.com/Learn-Robotics-Programming-cutting-edge-Raspberry/dp/1803246987/). In it you will:
+These services come from the robot built in [Learn Robotics Programming, 3rd Edition](https://www.amazon.com/dp/1803246987). In it you will:
 
 - Specify and order robot parts.
 - Assemble them into a robotics platform.
@@ -296,6 +296,6 @@ These services come from the robot built in [Learn Robotics Programming, 3rd Edi
 - Integrate AI models for face detection, speech recognition and speech synthesis.
 - Learn and practice essential Linux skills, and automate them with PyInfra.
 
-<a href="https://www.amazon.com/Learn-Robotics-Programming-cutting-edge-Raspberry/dp/1803246987/" title="Learn Robotics Programming, 3rd Edition">{% img_responsive "content/2026/08/17-tidying-up-with-hook-and-loop-cable-ties/hook-and-loop-cable-ties-robot.jpg", "The Learn Robotics Programming 3rd edition robot" %}</a>
+<a href="https://www.amazon.com/dp/1803246987" title="Learn Robotics Programming, 3rd Edition">{% img_responsive "content/2026/08/17-tidying-up-with-hook-and-loop-cable-ties/hook-and-loop-cable-ties-robot.jpg", "The Learn Robotics Programming 3rd edition robot" %}</a>
 
 If you'd like more robot debugging tips as I write them up, follow along on [Bluesky](https://bsky.app/profile/orionrobots.bsky.social), [Mastodon](https://fosstodon.org/@orionrobots), [Threads](https://www.threads.com/@orionrobots), [LinkedIn](https://www.linkedin.com/company/orionrobots) or [Facebook](https://www.facebook.com/orionrobots/), or grab the [RSS feed](/rss.xml).
