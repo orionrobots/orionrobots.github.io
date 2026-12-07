@@ -1,0 +1,18 @@
+---
+layout: page
+search_exclude: true
+eleventyExcludeFromCollections: true
+title: Search
+permalink: /search/index.html
+---
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+<div id="search"></div>
+<noscript>Search needs JavaScript. You can also browse the <a href="/tags/">tags</a> or the <a href="/archive.html">post archive</a>.</noscript>
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener('DOMContentLoaded', function () {
+    var ui = new PagefindUI({ element: '#search', showSubResults: true, resetStyles: false })
+    var q = new URLSearchParams(window.location.search).get('q')
+    if (q) ui.triggerSearch(q)
+  })
+</script>

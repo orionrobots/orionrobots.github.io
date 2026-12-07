@@ -63,9 +63,8 @@
             {% include nav.liquid %}
             <!-- Content -->
             <div class="row">
-                <div id="col-main" class="content {{ content_class }}">
-                    <div class="gcse-searchresults"></div>
-                    <nav class="row g-0 border rounded tag-row">
+                <div id="col-main" class="content {{ content_class }}"{% unless search_exclude %} data-pagefind-body{% endunless %}>
+                    <nav class="row g-0 border rounded tag-row" data-pagefind-ignore>
                         <div class="row g-0">
                             {% unless tags == empty %}
                                 <nav>
@@ -76,7 +75,7 @@
                         </div>
                         <div class="row g-0">{% include social-sharing %}</div>
                     </nav>
-                    <h2 class="page-header">{{ title }} {% if tagline %}<small>{{tagline}}</small>{% endif %}</h2>
+                    <h2 class="page-header" data-pagefind-meta="title">{{ title }} {% if tagline %}<small>{{tagline}}</small>{% endif %}</h2>
                     <div class="row-fluid post-full">
                         <div class="span12">                        
                             {% block post_info %}{% endblock %}

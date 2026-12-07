@@ -1,3 +1,4 @@
 {
-    "permalink": "products/{{ page.fileSlug }}.html"
+    "permalink": "products/{{ page.fileSlug }}.html",
+    "search_exclude": true
 }

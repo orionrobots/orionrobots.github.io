@@ -535,3 +535,37 @@ Then('the footer privacy link should point to the privacy page', async function 
   const href = await link.getAttribute('href')
   if (href !== '/privacy_and_cookies.html') throw new Error(`Footer privacy link href is ${href}`)
 })
+
+// Site search (Pagefind)
+let searchRequests = []
+
+When('I search for {string} from the nav search box', async function (query) {
+  searchRequests = []
+  page.on('request', request => searchRequests.push(request.url()))
+  await page.goto(BASE_URL, { waitUntil: 'load', timeout: 30000 })
+  await page.locator('#nav-search').fill(query)
+  await Promise.all([
+    page.waitForURL(/\/search\/(index\.html)?\?q=/, { timeout: 30000 }),
+    page.locator('#nav-search').press('Enter')
+  ])
+})
+
+Then('the search results should link to {string}', async function (path) {
+  const result = page.locator(`.pagefind-ui__result-link[href*="${path}"]`).first()
+  await result.waitFor({ state: 'visible', timeout: 15000 })
+})
+
+Then('no Google search script should have been requested', async function () {
+  const google = searchRequests.filter(url => url.includes('cse.google.com'))
+  if (google.length) throw new Error(`Google search was requested: ${google.join(', ')}`)
+})
+
+When('I open a forum thread page', async function () {
+  const response = await page.goto(`${BASE_URL}/forums/lego_discussion/balls_for_building_gbc_modules/`, { waitUntil: 'load', timeout: 30000 })
+  if (!response || !response.ok()) throw new Error(`Forum page failed to load: ${response && response.status()}`)
+})
+
+Then('the page should not be marked for the search index', async function () {
+  const marked = await page.locator('[data-pagefind-body]').count()
+  if (marked) throw new Error('Forum page has data-pagefind-body, so it would be indexed')
+})

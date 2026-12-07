@@ -108,6 +108,18 @@ module.exports = function (eleventyConfig) {
     return moment(date).format(format)
   })
 
+  // Site search: index _site with Pagefind after every build (also in serve,
+  // whose rebuilds would otherwise drop _site/pagefind). Pages opt in with
+  // data-pagefind-body in common.liquid; set search_exclude to leave one out.
+  eleventyConfig.on('eleventy.after', async ({ dir }) => {
+    const pagefind = await import('pagefind')
+    const { index } = await pagefind.createIndex()
+    const { page_count: pageCount } = await index.addDirectory({ path: dir.output })
+    await index.writeFiles({ outputPath: `${dir.output}/pagefind` })
+    await pagefind.close()
+    console.log(`[pagefind] scanned ${pageCount} pages`)
+  })
+
   eleventyConfig.addCollection('tagList', (collection) => {
     const tagsDict = {}
 

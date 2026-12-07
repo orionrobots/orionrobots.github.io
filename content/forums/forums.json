@@ -1,4 +1,5 @@
 {
     "permalink": "forums/{{ page.fileSlug }}.html",
-    "layout": "page"
+    "layout": "page",
+    "search_exclude": true
 }

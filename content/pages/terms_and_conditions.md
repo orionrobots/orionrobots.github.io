@@ -37,21 +37,15 @@ Although we will take measures internally to prevent such occurrences, the conte
 
 We will not ask for or disclose any other personal information from any reader or user.
 
-Orionrobots.co.uk is a participant in the Amazon Europe S.à r.l. Associates Programme, an affiliate advertising programme designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.co.uk. We also participate in Google ad bars and Google search providing both ad revenue and a search box.
-
-The advertising should be relevant to the article being read - if a user finds adverts on the site that are completely inappropriate, please contact us and we will investigate - we have already taken steps to ensure certain ad campaigns on Google Ads will never be shown here.
+Orionrobots.co.uk is a participant in the Amazon Europe S.à r.l. Associates Programme, an affiliate advertising programme designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.co.uk.
 
 <h1  id="Cookie_Policy">Cookie Policy</h1>
 
 Like most websites, Orionrobots uses cookies to store login information so you do not need to re-enter your details as you navigate or return to the site.
 
-The Google Ad and search services we use may also use both Google and Doubleclick cookies to provide relevant advertising and ensure that we are correctly paid for them.
+Site search runs on this site itself (Pagefind) and sets no cookies.
 
 Google analytics is used from time to time to identify trends so Orionrobots can best optimize the content to visitors - for example we have used to target translations to audiences from non-English speaking regions, and we have also used this to look at loading times to ensure users have a good experience.
-
-* Cookies are used to serve ads on this site.
-* The cookies are used to serve ads to users based on their visit to this sites and other sites on the Internet.
-* Users may opt out of the use of the DART cookie by visiting the  <a  href="https://support.google.com/ads/answer/2662922?hl=en-GB" rel="external" target="_blank">Google ad and content network privacy policy</a>.
 
 <h1  id="Summary">Summary</h1>
 

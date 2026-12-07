@@ -1,5 +1,6 @@
 ---
 layout: index
+search_exclude: true
 title: Welcome to Orionrobots
 pin_links:
   - image: /galleries/2026/Learn-robotics-programming-3rd-edition-banner-2048.png

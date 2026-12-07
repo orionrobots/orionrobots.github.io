@@ -4,7 +4,6 @@ encoding: UTF-8
 permalink: /:categories/:year/:month/:day/:title.html
 # todo - shuttle things into a downloads folder for usable downloadable stuff (unless github makes more sense)
 include:
-  - ads.txt
   - assets
   # css/js precompiled with webpack out here
   - dist

@@ -1,5 +1,6 @@
 ---
 layout: page
+search_exclude: true
 tag: 'robot-building'
 permalink: /robot_building.html
 title: Robot Building on Orionrobots
