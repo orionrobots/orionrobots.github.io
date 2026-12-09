@@ -17,6 +17,7 @@ class TagIndex {
       permalink: '/tags/index.html',
       eleventyExcludeFromCollections: true,
       layout: 'page',
+      search_exclude: true,
       title: 'Tags'
     }
   }

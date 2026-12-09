@@ -14,9 +14,10 @@
                     </li>
                 {% endfor %}
             </ul>
-            <form class="d-flex">
-            <script async src="https://cse.google.com/cse.js?cx=partner-pub-1306094303661715:fq05xlly9cj"></script>
-            <div class="gcse-searchbox"></div>
+            <form class="d-flex" role="search" action="/search/" method="get">
+                <label for="nav-search" class="visually-hidden">Search Orionrobots</label>
+                <input id="nav-search" class="form-control me-2" type="search" name="q" placeholder="Search" autocomplete="off">
+                <button class="btn btn-outline-light" type="submit">Search</button>
             </form>
         </div>
     </div>

@@ -1,0 +1,47 @@
+---
+layout: page
+search_exclude: true
+eleventyExcludeFromCollections: true
+title: Search
+permalink: /search/index.html
+---
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+<style>
+  /* resetStyles is off so the UI inherits site fonts; undo the native button look */
+  .pagefind-ui__search-clear { border: 0; font-family: inherit; }
+  .search-sort { margin: .75rem 0; }
+</style>
+<div class="search-sort">
+  <label for="search-sort">Sort by</label>
+  <select id="search-sort" class="form-select-sm">
+    <option value="">Best match</option>
+    <option value="desc">Newest first</option>
+    <option value="asc">Oldest first</option>
+  </select>
+  <small class="text-secondary">Undated pages (wiki) come last when sorting by date.</small>
+</div>
+<div id="search"></div>
+<noscript>Search needs JavaScript. You can also browse the <a href="/tags/">tags</a> or the <a href="/archive.html">post archive</a>.</noscript>
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener('DOMContentLoaded', function () {
+    var ui
+    var select = document.getElementById('search-sort')
+    var params = new URLSearchParams(window.location.search)
+    var query = params.get('q') || ''
+    if (['asc', 'desc'].indexOf(params.get('sort')) !== -1) select.value = params.get('sort')
+
+    function start () {
+      if (ui) ui.destroy()
+      var options = { element: '#search', showSubResults: true, resetStyles: false }
+      if (select.value) options.sort = { date: select.value }
+      ui = new PagefindUI(options)
+      if (query) ui.triggerSearch(query)
+      ui.__input = document.querySelector('.pagefind-ui__search-input')
+      ui.__input.addEventListener('input', function () { query = ui.__input.value })
+    }
+
+    select.addEventListener('change', start)
+    start()
+  })
+</script>
