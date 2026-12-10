@@ -103,6 +103,17 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addGlobalData('JB', () => getDataFromConfigYaml('JB'))
   eleventyConfig.addGlobalData('author', () => getDataFromConfigYaml('author'))
   eleventyConfig.addGlobalData('now', () => new Date())
+  // Content hash of the webpack bundle, appended to its URL so a changed
+  // bundle bypasses browser and Cloudflare caches (JS is cached for a day).
+  eleventyConfig.addGlobalData('bundle_version', () => {
+    try {
+      const hash = require('crypto').createHash('md5')
+      hash.update(require('fs').readFileSync('dist/bundle.js'))
+      return hash.digest('hex').slice(0, 10)
+    } catch {
+      return 'dev'
+    }
+  })
 
   eleventyConfig.addNunjucksFilter('date', function (date, format) {
     return moment(date).format(format)

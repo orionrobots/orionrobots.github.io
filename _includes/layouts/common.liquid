@@ -47,7 +47,7 @@
         <meta name="author" content="{{ author | default: "Danny Staple"}}">
         <meta name="article:author" property="article:author" content="{{ author | default: "Danny Staple"}}">
 
-        <script type="text/javascript" src="/dist/bundle.js"></script>
+        <script type="text/javascript" src="/dist/bundle.js?v={{ bundle_version }}"></script>
         {% capture css %}{% include css/bootstrap-style.css %}{% endcapture %}
         <style>{{ css | cssmin }}
         </style>

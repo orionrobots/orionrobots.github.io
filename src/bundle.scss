@@ -69,3 +69,15 @@ $font-family-code: monospace;
   padding: 0.2em 0.4em;
   border-radius: 3px;
 }
+
+// Pagefind's clear button as a Bootstrap button. Pagefind styles it with two
+// classes, so repeating the class beats it without !important.
+.pagefind-ui__search-clear.pagefind-ui__search-clear.pagefind-ui__search-clear {
+  @extend .btn;
+  @extend .btn-outline-secondary;
+  @extend .btn-sm;
+  // the input is about 50px tall; centre the small button in it
+  top: 10px;
+  right: 0.75rem;
+  height: auto;
+}
