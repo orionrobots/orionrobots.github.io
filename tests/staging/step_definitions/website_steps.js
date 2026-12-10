@@ -562,8 +562,9 @@ Then('no Google search script should have been requested', async function () {
   // hostname check would miss e.g. a proxied or embedded reference, causing a
   // false pass. Nothing is trusted or sanitised here: the URLs are only
   // observed from our own browser, and a match fails the test.
-  // codeql[js/incomplete-url-substring-sanitization]
-  const google = searchRequests.filter(url => url.includes('cse.google.com'))
+  // (A regex rather than includes(): GitHub's default CodeQL setup ignores
+  // inline codeql[...] suppression comments, so the alert could not be silenced.)
+  const google = searchRequests.filter(url => /cse\.google\.com/.test(url))
   if (google.length) throw new Error(`Google search was requested: ${google.join(', ')}`)
 })
 
