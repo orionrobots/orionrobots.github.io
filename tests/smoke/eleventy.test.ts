@@ -188,6 +188,38 @@ function checkContentPassthrough (): string[] {
   return errors
 }
 
+// Every content/yyyy/mm/dd-name/ post folder needs a redirect to its post in htaccess:
+// by one of the two filename patterns, or by its own exception rule
+function checkPostFolderRedirects (): string[] {
+  const rules = fs.readFileSync(path.join(ROOT, 'htaccess'), 'utf8')
+    .split('\n').filter(line => !line.startsWith('#'))
+  const exceptions = new Map(rules.flatMap(line => {
+    const m = line.match(/^RewriteRule \^(\d{4}\/\d\d\/\d\d-[^\s(]+)\S* https:\/\/orionrobots\.co\.uk\/(\S+\.html) /)
+    return m == null ? [] : [[m[1], m[2]] as const]
+  }))
+  const errors: string[] = []
+  if (rules.some(line => line.includes('%{DOCUMENT_ROOT}'))) {
+    errors.push('htaccess uses %{DOCUMENT_ROOT}, which is unreliable on the IONOS hosting')
+  }
+  const built = (rel: string): boolean => fs.existsSync(path.join(SITE_DIR, rel))
+  const folders = new Set(listFiles(CONTENT_DIR)
+    .filter(file => file.endsWith('.md'))
+    .map(file => path.relative(CONTENT_DIR, path.dirname(file)).split(path.sep).join('/'))
+    .filter(dir => /^\d{4}\/\d\d\/\d\d-[^/]+$/.test(dir)))
+  for (const folder of folders) {
+    const [year, month, dayName] = folder.split('/')
+    const day = dayName.slice(0, 2)
+    const target = exceptions.get(folder)
+    const covered = target != null
+      ? built(target)
+      : [dayName, dayName.slice(3)].some(name => built(`${year}/${month}/${day}/${name}.html`))
+    if (!covered) {
+      errors.push(`content/${folder}/: no redirect to its post; name the post file like the folder`)
+    }
+  }
+  return errors
+}
+
 function main (): void {
   console.log(SKIP_BUILD
     ? 'Running 11ty smoke checks against the existing _site…'
@@ -232,6 +264,7 @@ function main (): void {
   errors.push(...checkTagLinks())
   errors.push(...checkSocialImages())
   errors.push(...checkContentPassthrough())
+  errors.push(...checkPostFolderRedirects())
 
   // Parse eleventy's reported write count for informational output
   const wroteMatch = result.output.match(/Wrote (\d+) files? in/)

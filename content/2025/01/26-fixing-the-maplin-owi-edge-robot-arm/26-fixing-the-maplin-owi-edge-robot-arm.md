@@ -35,7 +35,7 @@ One I got all of this, the I could start using the workshop to test this arm.
 
 The repository had a very bad case of bit-rot, when old code goes stale, and no longer works.
 
-My github repository with the USB robot arm has code that's over 10 years old. In my previous post, I had to [contact github for help with repository movement](/2025/01/04-thanks-to-github.html). This meant I could start supporting problems people had with this code:
+My github repository with the USB robot arm has code that's over 10 years old. In my previous post, I had to [contact github for help with repository movement](/2025/01/04/04-thanks-to-github.html). This meant I could start supporting problems people had with this code:
 
 - The script to install this on Debian/Raspberry Pi no longer works - this script is OLD, and will not work in bookworm. It installed into the system python.
 - The setup.py name and folder names didn't agree. let's bve honest `usb_arm` is far too generic a name for this thing.
