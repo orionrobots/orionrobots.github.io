@@ -19,7 +19,7 @@ correction = error * constant
 set_motors(speed + correction, speed - correction)
 ```
 
-If you are not familiar with [proportional control](2023/08/05/raspberry-pi-pico-line-follower), it is a way of controlling a robot by measuring the error between the desired state and the actual state. The error is then multiplied by a constant, so the larger the error, the larger the correction will be. By adding the correction to one motor, and subtracting from the other, the robot would turn to try and reduce the error.
+If you are not familiar with [proportional control](/2023/08/05/raspberry-pi-pico-line-follower.html), it is a way of controlling a robot by measuring the error between the desired state and the actual state. The error is then multiplied by a constant, so the larger the error, the larger the correction will be. By adding the correction to one motor, and subtracting from the other, the robot would turn to try and reduce the error.
 
 However, what this robot did was steer the opposite way, and a part of the loop for line detection stopped the robot as it crossed a line. The student was confused as to why the robot was steering the wrong way.
 

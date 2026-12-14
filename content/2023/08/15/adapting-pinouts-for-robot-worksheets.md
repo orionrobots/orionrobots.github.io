@@ -11,7 +11,7 @@ I started with specifying a fully loaded robot, bristling with sensors, with the
 
 The fully loaded robot would have the following sensors:
 
-- A Cytron maker line sensor (see [How to add line following to a robot with Raspberry Pi Pico and Python/](/2023/08/05/raspberry-pi-pico-line-follower/))
+- A Cytron maker line sensor (see [How to add line following to a robot with Raspberry Pi Pico and Python/](/2023/08/05/raspberry-pi-pico-line-follower.html))
 - Two RWCL-1601 Ultrasonic distance sensors
 - Two optical motor encoders
 
@@ -176,7 +176,7 @@ This gave me a table with the images in it, resulting in the card at the top of 
 
 This was a neat way to make a reference card for the project. I used this reference card to build and wire up the robot, and I was able to share it with a mentor who will be collaborating with me on making some worksheets for these robots, and getting familiar with assembling one himself. Now I've learned this technique, I'll be refining it and using it for further robot projects - guides or worksheets for students, for my own reference, and for online content around them.
 
-After wiring this robot, and some test code, I got it to do the line following in my previous post [How to add line following to a robot with Raspberry Pi Pico and Python/](/2023/08/05/raspberry-pi-pico-line-follower/). I'll be writing up the worksheets for this soon.
+After wiring this robot, and some test code, I got it to do the line following in my previous post [How to add line following to a robot with Raspberry Pi Pico and Python/](/2023/08/05/raspberry-pi-pico-line-follower.html). I'll be writing up the worksheets for this soon.
 
 Gadgetoid has made a neat little tool here, which I hope to use again.
 

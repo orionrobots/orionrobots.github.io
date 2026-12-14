@@ -33,7 +33,7 @@ When building this I noticed this new piece, a rubber part with two axle holes, 
 ## First Program
 
 Time to create the first program, okay not quite the first, but I am not sure I count the "Well Done" demo. This basically went forward and back. After downloading it - the robot seems to veer immediately to its left. I remove my added Ultrasonic sensor (
- [Last blog post](2007/01/10/orionrobots-gets-our-first-nxt) - I jumped the gun again), tried again in case that was the cause. It is returning to the same spot, but at a different angle.
+ [Last blog post](/2007/01/10/orionrobots-gets-our-first-nxt.html) - I jumped the gun again), tried again in case that was the cause. It is returning to the same spot, but at a different angle.
 
 I try it on 5 seconds off the pad- and the veer does not seem to be an issue. I weight down the pad - and it returns fine - it seems that on the laminate floor, the pad is kicked away at an angle as the robot sets off. My advice is to weigh it down with something so it doesn't slip around.
 
