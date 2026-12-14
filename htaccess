@@ -124,6 +124,14 @@ RewriteRule ^2025/02/12-rcwl-1601-dimensions(/|\.html)?$ https://orionrobots.co.
 RewriteRule ^2025/02/17-learn-robotics-programming-3rd-edition(/|\.html)?$ https://orionrobots.co.uk/2025/02/12/learn-robotics-programming-3rd-edition.html [R=301,L]
 RewriteRule ^2025/10/18-discovery-magic(/|\.html)?$ https://orionrobots.co.uk/2025/09/11/18-discovery-magic.html [R=301,L]
 
+# IONOS has MultiViews on: /x/ (and /x.html/) resolves to the file x.html with "/" as
+# PATH_INFO, which would pass the -f check below and then 404. So 301 it first.
+RewriteCond %{PATH_INFO} ^/+$
+RewriteCond %{REQUEST_FILENAME} \.html$
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_URI} ^/(.+?)(\.html)?/+$
+RewriteRule ^ https://orionrobots.co.uk/%1.html [R=301,L]
+
 # If the URL points to a real existing item then do nothing
 RewriteCond %{REQUEST_FILENAME} -s [OR]
 RewriteCond %{REQUEST_FILENAME} -l [OR]
