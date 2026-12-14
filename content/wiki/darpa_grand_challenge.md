@@ -20,7 +20,7 @@ With the vehicles are chaser cars, to keep them out of danger, with a kill-switc
 
 ## 2005 Event
 
-[My Blog post on the 2005 Darpa Grand Challenge]({/2005/10/08/more-info-on-the-darpa-grand-challenge-result)
+[My Blog post on the 2005 Darpa Grand Challenge](/2005/10/08/more-info-on-the-darpa-grand-challenge-result.html)
 
 ## 2004 Event
 

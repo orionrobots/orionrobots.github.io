@@ -13,7 +13,7 @@ tags:
 title: Battery Storage - simple divider
 using_mathjax: false
 ---
-When I'm testing robots, I tend to use a lot of AA batteries. My preference is to use NiMH rechargeables. One issue is that the charger I have can only charge four, while some of my robots may use 12. So I have to charge them in batches. See [Why we are using AA batteries](2013/03/28/why-are-we-using-aa-batteries) for why I use AA batteries when building robots.
+When I'm testing robots, I tend to use a lot of AA batteries. My preference is to use NiMH rechargeables. One issue is that the charger I have can only charge four, while some of my robots may use 12. So I have to charge them in batches. See [Why we are using AA batteries](/2013/03/28/why-are-we-using-aa-batteries.html) for why I use AA batteries when building robots.
 
 This means I need a few ways to manage them. I also need to keep track of which batteries are in which robot, so I know where they are (and not leave them to rot in a robot I don't use for a while).
 

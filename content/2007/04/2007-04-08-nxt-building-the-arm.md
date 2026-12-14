@@ -64,10 +64,10 @@ Well - in the NXT guide, we have animals next - the scorpion - Spike.. Cool..
 
 ## Links
 
-- [Previously - NXT - The Ultrasonic Sensor Tutorial]({/2007/01/23/nxt-the-ultrasonic-sensor-tutorial)
-- [NXT - The Grabber]({/2007/01/18/nxt-the-grabber)
-- [Getting stuck into the NXT]({/2007/01/13/getting-stuck-into-the-nxt)
-- [OrionRobots gets our first NXT]({/2007/01/10/orionrobots-gets-our-first-nxt)
+- [Previously - NXT - The Ultrasonic Sensor Tutorial](/2007/01/23/nxt-the-ultrasonic-sensor-tutorial.html)
+- [NXT - The Grabber](/2007/01/18/nxt-the-grabber.html)
+- [Getting stuck into the NXT](/2007/01/13/getting-stuck-into-the-nxt.html)
+- [OrionRobots gets our first NXT](/2007/01/10/orionrobots-gets-our-first-nxt.html)
 - [NXT](/wiki/nxt.html "Lego's NeXT generation robotics kit")
 - [Lego](/wiki/lego.html "The best known construction toy")
 - [Mindstorms](/wiki/mindstorms.html "A Robotic construction toy system from Lego")
