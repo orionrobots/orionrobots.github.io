@@ -117,6 +117,7 @@ RewriteRule ^dojo/obstacles/?$ https://drive.google.com/file/d/1Qa1zQxD-eVhmJGW7
 RewriteRule ^dojo/thonny/?$ https://drive.google.com/file/d/17jP2cvMQIRG5ZUo4uXjmtOCUoOoJHCdj/view [R=302,L]
 RewriteRule ^dojo/sounds/?$ https://drive.google.com/file/d/1FrIf357YHjGyzLHJ9PTQjfBKRt-TknCV/view [R=302,L]
 RewriteRule ^dojo/christmas/?$ https://drive.google.com/file/d/1WWMCv00XrGVMJ5ayw8fNBW0ioB2DG1Bm/view [R=302,L]
+RewriteRule ^dojo/parts/?$ https://docs.google.com/spreadsheets/d/1R2lG74QCcObKLkKqf_oYzyCAF-R8ebP5gqSndH6jCto/view [R=302,L]
 
 ## FORUMS
 
