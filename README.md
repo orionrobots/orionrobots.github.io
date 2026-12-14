@@ -91,6 +91,12 @@ Note - the goal is to arrive at a better structure, that is a work in progress.
 - src -> Eleventy etensions in JS, scss style stuff. All used in site generation
 - / - config scripts for eleventy, tools, linters, readmes. Dockerfiles for serving, some utility tools. It has the main content index and favicon, which should not be there.
 
+## Posts with their own folder
+
+For a post with images, use `content/yyyy/mm/dd-name/dd-name.md`, with a front matter `date` matching the folder.
+`htaccess` then redirects `/yyyy/mm/dd-name/` to the post (`/yyyy/mm/dd/dd-name.html`).
+The site smoke test fails for a post folder with no redirect.
+
 ## If you make changes to htaccess
 
 For an experience closer to hosting, use docker compose:

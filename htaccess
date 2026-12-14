@@ -99,6 +99,31 @@ RewriteRule ^tags/python/?$ https://orionrobots.co.uk/tags/python-programming/ [
 # Gallery folder renamed from "Round up of the Challenge on Saturday the 2nd April 2005" (spaces/uppercase).
 RewriteRule ^galleries/2005-04-02-robot-building-challenge-saturday/Round\ up\ of\ the\ Challenge\ on\ Saturday\ the\ 2nd\ April\ 2005(/.*)?$ /galleries/2005-04-02-robot-building-challenge-saturday/round-up-of-the-challenge-on-saturday-the-2nd-april-2005$1 [R=301,L]
 
+# Post folders: content/yyyy/mm/dd-name/ reaches _site for its media but has no index page,
+# so 301 the folder URL (and <folder>.html) to the post's canonical URL.
+# Don't use %{DOCUMENT_ROOT} here: IONOS shared hosting is reported not to set it to the site
+# folder. Instead, %1 is the site folder taken from REQUEST_FILENAME.
+# Post file named like the folder: 04-name/04-name.md
+RewriteCond %{REQUEST_FILENAME} ^(.*)/\d{4}/\d{2}/\d{2}-
+RewriteCond %1/$1/$2/$3/$3-$4.html -f
+RewriteRule ^(\d{4})/(\d{2})/(\d{2})-([^/.]+)(/|\.html)?$ https://orionrobots.co.uk/$1/$2/$3/$3-$4.html [R=301,L]
+# Post file named without the day: 04-name/name.md
+RewriteCond %{REQUEST_FILENAME} ^(.*)/\d{4}/\d{2}/\d{2}-
+RewriteCond %1/$1/$2/$3/$4.html -f
+RewriteRule ^(\d{4})/(\d{2})/(\d{2})-([^/.]+)(/|\.html)?$ https://orionrobots.co.uk/$1/$2/$3/$4.html [R=301,L]
+# Older folders matching neither pattern. Name new posts to match one instead of adding here.
+RewriteRule ^2017/05/14-skittlebot-video(/|\.html)?$ https://orionrobots.co.uk/2017/05/14/skittlebot-working.html [R=301,L]
+RewriteRule ^2024/04/13-piwars-2024-grab-and-lift(/|\.html)?$ https://orionrobots.co.uk/2024/04/13/13-piwars-2024-grab-and-lift-mechanism.html [R=301,L]
+RewriteRule ^2024/08/17-sample-spools(/|\.html)?$ https://orionrobots.co.uk/2024/08/17/3d-print-sample-spools.html [R=301,L]
+RewriteRule ^2024/08/25-my-figure-making-process(/|\.html)?$ https://orionrobots.co.uk/2024/08/25/how-i-make-figures.html [R=301,L]
+RewriteRule ^2024/10/09-picobot-build(/|\.html)?$ https://orionrobots.co.uk/2024/10/09/reader-feedback-on-learn-robotics-programming.html [R=301,L]
+RewriteRule ^2024/10/12-reassign-chat-user-openwebui(/|\.html)?$ https://orionrobots.co.uk/2024/10/12/reassigning-openwebui-chat-users.html [R=301,L]
+RewriteRule ^2024/10/20-micromouse-sensors(/|\.html)?$ https://orionrobots.co.uk/2024/10/20/uk-micromouse-sensors.html [R=301,L]
+RewriteRule ^2025/02/12-freecad-assemblies(/|\.html)?$ https://orionrobots.co.uk/2025/02/12/2025-freecad-assemblies.html [R=301,L]
+RewriteRule ^2025/02/12-rcwl-1601-dimensions(/|\.html)?$ https://orionrobots.co.uk/2025/02/12/rcwl-1601-ultrasonic-sensor-dimensions.html [R=301,L]
+RewriteRule ^2025/02/17-learn-robotics-programming-3rd-edition(/|\.html)?$ https://orionrobots.co.uk/2025/02/12/learn-robotics-programming-3rd-edition.html [R=301,L]
+RewriteRule ^2025/10/18-discovery-magic(/|\.html)?$ https://orionrobots.co.uk/2025/09/11/18-discovery-magic.html [R=301,L]
+
 # If the URL points to a real existing item then do nothing
 RewriteCond %{REQUEST_FILENAME} -s [OR]
 RewriteCond %{REQUEST_FILENAME} -l [OR]
