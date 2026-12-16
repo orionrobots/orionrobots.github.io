@@ -9,7 +9,7 @@ So our robot is wired up, and on a bench power supply, and we have things drivin
 
 ![Big Ole Yellow Battery Box](/2024/01/27/big-ole-yellow-motor-battery-box.JPG)
 
-However, 3 of the batteries out of Big Ole Yellow, the Piwars robot are refusing to charge, with the MiBoxer charger saying error. It's possible that my [previous wiring error](/2024/01/09/09-piwars-yukon-power-issue.md), putting batteries through what should have been a motor connection, damaged the batteries.
+However, 3 of the batteries out of Big Ole Yellow, the Piwars robot are refusing to charge, with the MiBoxer charger saying error. It's possible that my [previous wiring error](/2024/01/09/09-piwars-yukon-power-issue.html), putting batteries through what should have been a motor connection, damaged the batteries.
 
 Given that the motors, and the Yukon were fine, I'd assumed nothing else was damaged. We have spares, but it's frustrating as they are from a relatively new set of PowerOwl branded NiMH batteries.
 

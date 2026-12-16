@@ -32,8 +32,8 @@ The Tekno 2.0 was similar, but also came with a wireless remote control.
 
 ## Related
 
-* [Furby](/wiki/furby.md)
-* [Robotic Gadgets And Toys](_posts/2005-08-02-robotic-toys-and-gadgets.md)
+* [Furby](/wiki/furby.html)
+* [Robotic Gadgets And Toys](/2005/08/02/robotic-toys-and-gadgets.html)
 
 ## Links
 

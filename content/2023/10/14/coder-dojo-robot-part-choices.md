@@ -39,7 +39,7 @@ Since this was going to be a fleet of robots, I opted for Pico WH's with the hea
 
 I wanted a motor driver that was easy to understand instead of hiding things. For this I remembered the Cytron Maker Drive, a dual motor driver with a simple interface, and provides power for the Raspberry Pi Pico. However, at the time I was specifying this, those driver were out of stock.
 
-I settled on a very close cousin, the [Cytron 3A driver](https://thepihut.com/products/3a-4v-16v-2-channel-dc-motor-driver). This is very similar to the maker drive, but a little more expensive and larger. Both have buttons to test motors with, LED's to indicate what is going on. They also have 6 inputs to control them. See my previous post on the coder dojo robot, [Adapting Pinouts for Robot Worksheets](2023/08/15/adapting-pinouts-for-robot-worksheets.html) for more details.
+I settled on a very close cousin, the [Cytron 3A driver](https://thepihut.com/products/3a-4v-16v-2-channel-dc-motor-driver). This is very similar to the maker drive, but a little more expensive and larger. Both have buttons to test motors with, LED's to indicate what is going on. They also have 6 inputs to control them. See my previous post on the coder dojo robot, [Adapting Pinouts for Robot Worksheets](/2023/08/15/adapting-pinouts-for-robot-worksheets.html) for more details.
 
 {% img_responsive "content/2023/10/14/cytron-mdd3a-in-robot.jpg", "Cytron MDD3A in robot" %}
 
@@ -61,7 +61,7 @@ These sensors are great for activities, we can start with showing distance on sc
 
 Line following is an easy and fun way for kids to start robotics. For this I chose the [Cytron Maker line](https://thepihut.com/products/maker-line-simplifying-line-sensor). The maker line is very easy to use, with a digital output pin for each sensor, and switches to calibrate the sensor against the lines. They have 5 sensor elements, are easy to mount with a couple of bolts on the robot. They cost only £8 too, so this was an easy choice.
 
-See [Raspberry Pi Pico Line Follower](2023/08/05/raspberry-pi-pico-line-follower.html) to see the code I wrote for them and how I mounted them.
+See [Raspberry Pi Pico Line Follower](/2023/08/05/raspberry-pi-pico-line-follower.html) to see the code I wrote for them and how I mounted them.
 
 {% img_responsive "content/2023/10/14/cytron-maker-line-on-robot.png", "Maker line on robot" %}
 

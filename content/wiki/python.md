@@ -14,4 +14,4 @@ There are a large number of API's written for Python on the net, making it fairl
 
 It is a very good choice for AI code because it encourages good readable code practices, and allows you to concentrate more on program behaviour than minute details.
 
-[Simple Parallel Port LED Board](2004/11/05/simple-parallel-port-led "How to attach and program an LED to the parallel port on a PC") - A project using Python to control an external device
+[Simple Parallel Port LED Board](/2004/11/05/simple-parallel-port-led.html "How to attach and program an LED to the parallel port on a PC") - A project using Python to control an external device

@@ -15,7 +15,7 @@ We will be using Thonny to write this code.
 
 ## The robot
 
-The robot we are using is a simple two wheeled robot, with a caster wheel at the front. See [Raspberry Pi Pico Line Follower](/2023/08/05/raspberry-pi-pico-line-follower/) for details on how to build the robot.
+The robot we are using is a simple two wheeled robot, with a caster wheel at the front. See [Raspberry Pi Pico Line Follower](/2023/08/05/raspberry-pi-pico-line-follower.html) for details on how to build the robot.
 
 We will be adding some further components:
 
