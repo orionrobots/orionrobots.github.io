@@ -125,7 +125,7 @@ I then started lining up some of the above inventory on what would be the lower 
 
 This process took about an hour. But I began to get quicker at making the cuts, and getting things hot-glued in place. It also seemed to go through hot glue sticks pretty quickly!
 
-[![Lower Layer](/galleries/2021/05-23-foam-core-drawer-dividers/thumbnails/drawer-lower-layer.jpg)](/galleries/2021/05-23-foam-core-drawer-dividers/drawer-lower-layer.jpg)
+[![Lower Layer](/galleries/2021/05-23-foam-core-drawer-dividers/drawer-lower-layer.jpg)](/galleries/2021/05-23-foam-core-drawer-dividers/drawer-lower-layer.jpg)
 
 ## Upper Layer
 
