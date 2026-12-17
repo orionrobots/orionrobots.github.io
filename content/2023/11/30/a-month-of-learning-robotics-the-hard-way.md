@@ -21,7 +21,7 @@ I've built a reference robot for the Coder Dojo, with the intent of creating a f
 This has a Raspberry Pi Pico, breadboard, distance sensors, line following module, motor breakout and batteries on an Adafruit Mini Round 3 layers robot chassis kit.
 The robot started from [Worksheet on driving robots with Micropython](/2023/09/07/worksheet-on-driving-robots-with-micropython).
 
-I was doing an example with the distance sensors, for my sheet [Coder Dojo Robot Wall Avoiding](/2023/11/22/coder-dojo-robot-wall-avoiding).
+I was doing an example with the distance sensors, for my sheet [Coder Dojo Robot Wall Avoiding](/2023/11/12/coder-dojo-robot-wall-avoiding.html).
 I had the left and right sensors the wrong way around, with respect to the code and the [coder dojo wiring reference sheet](/2023/08/15/adapting-pinouts-for-robot-worksheets).
 I wondered why it wasn't working, and then realised my mistake.
 
