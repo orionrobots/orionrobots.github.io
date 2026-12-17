@@ -162,7 +162,7 @@ function listFiles (dir: string): string[] {
 }
 
 // Keep in sync with mediaFiletypes in .eleventy.js
-const CONTENT_MEDIA_EXTS = ['jpg', 'jpeg', 'JPG', 'png', 'gif', 'svg', 'avif', 'webp']
+const CONTENT_MEDIA_EXTS = ['jpg', 'jpeg', 'JPG', 'png', 'gif', 'svg', 'avif', 'webp', '3mf', 'FCStd']
 const CONTENT_DIR = path.join(ROOT, 'content')
 
 // content/ media must be passthrough-copied to the site root, markdown must not be copied raw
