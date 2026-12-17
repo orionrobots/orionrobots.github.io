@@ -24,6 +24,6 @@ Parts can change over time, for reasons you might never predict. Adapting a desi
 
 The amusing part is the initial power supply for the book was a 2Power charger, which also stopped selling part way through the book and caused me to update the recommendations then. I also used the Nano for some fo the latter experiments in the book due to how convenient it was compared to the other options.
 
-See my post [comparing anker power packs](/2025/07/08-comparing-anker-power-packs) for the last time I had to update the power supply recommendation for this book. The Anker Nano A1638 is a good replacement for the 2Power charger, and it is still available.
+See my post [comparing anker power packs](/2025/07/08/08-comparing-anker-power-packs.html) for the last time I had to update the power supply recommendation for this book. The Anker Nano A1638 is a good replacement for the 2Power charger, and it is still available.
 
 I can guarantee one thing, that this recommendation will need to change again in the future, but for now, this is a good option for your robotics projects.

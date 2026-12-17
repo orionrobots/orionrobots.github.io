@@ -48,7 +48,7 @@ It is using a reference colour here, as the colour files are not yet fully imple
 
 ![Lego Adder Subtractor Buggy](/2018/03/02-ldraw-to-scad/openscad-adder-subtractor-buggy.png)
 
-This is the [Adder Subtractor buggy](wiki/adder_subtractor_drive.html), a Lego RCX based robot that uses the adder subtractor drive for steering - it mechanically eliminates some of the motor differences, so the robot can drive straight.
+This is the [Adder Subtractor buggy](/wiki/adder_subtractor_drive.html), a Lego RCX based robot that uses the adder subtractor drive for steering - it mechanically eliminates some of the motor differences, so the robot can drive straight.
 
 This complex demonstration is a larger assembly with multiple LDraw parts files, a multi-part-data or MPD file. It took 26 seconds to render in OpenSCAD, as it's quite a large file.
 
