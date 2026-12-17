@@ -15,7 +15,7 @@ const {
   fortawesomeBrandsPlugin,
 } = require('@vidhill/fortawesome-brands-11ty-shortcode')
 
-const mediaFiletypes = 'jpg,jpeg,JPG,png,gif,svg,avif,webp'
+const mediaFiletypes = 'jpg,jpeg,JPG,png,gif,svg,avif,webp,3mf,FCStd'
 
 module.exports = function (eleventyConfig) {
   // Configure markdown parser

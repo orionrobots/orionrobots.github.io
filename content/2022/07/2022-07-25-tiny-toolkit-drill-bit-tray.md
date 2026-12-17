@@ -13,7 +13,7 @@ tags:
 title: Tiny Toolkit Drill bit tray
 using_mathjax: false
 ---
-Jarkman, the person who inspired my tiny toolkit suggested making and 3D Printing a tray so the bits are less likely to escape into the toolbag. This is building on the [Drill bits holder](https://orionrobots.co.uk/robot%20building/2022/07/24/tiny-drill-bits-for-tiny-toolkit.html) I made yesterday.
+Jarkman, the person who inspired my tiny toolkit suggested making and 3D Printing a tray so the bits are less likely to escape into the toolbag. This is building on the [Drill bits holder](/2022/07/24/tiny-drill-bits-for-tiny-toolkit.html) I made yesterday.
 
 I've used FreeCAD to make such a thing. I started by making a drawing of the original part for dimensions, and using that to draw the second part. I've not reliably found a way to sketch a new part related to/constrained by a first part in FreeCAD yet - I just have to sketch another part using the output dimensions from the first to constrain it. I'm probably still getting up to speed on FreeCAD.
 
