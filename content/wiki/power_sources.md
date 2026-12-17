@@ -17,8 +17,7 @@ removing them from the robot, and fitting new ones. They then represent
 a significant waste, and cost issue. They also take up more volume than
 most other components.
 
-[Recycling/wiki/recycling_batteries.html
-Batteries](/wiki/recycling_batteries.html "Recycling Batteries")
+[Recycling Batteries](/2005/07/01/recycling-batteries.html "Recycling Batteries")
 
 ## Rechargeable batteries
 

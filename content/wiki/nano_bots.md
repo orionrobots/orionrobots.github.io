@@ -28,7 +28,7 @@ They may even be programmed to replicate in some way when their numbers fall bel
 
 ## State of technology
 
-Currently [Nano Technology](/wiki/nano_technology.html "Also Known as Nanotech") is still infantile - but expect to see these as a reality in the next 5-10 years.
+Currently [Nano Technology](/2005/01/17/nano-technology.html "Also Known as Nanotech") is still infantile - but expect to see these as a reality in the next 5-10 years.
 
 ## Warnings
 

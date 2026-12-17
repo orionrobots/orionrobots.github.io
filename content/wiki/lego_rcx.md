@@ -25,8 +25,8 @@ The V1.0 came with an external 9v power jack, that was later ditched. I have see
 - [RCX Specifications](/wiki/rcx_specifications.html "RCX Specifications")
 - [Connecting the RCX with Manas](/wiki/lego_manas.html "Remote control Lego robot-like kits")
 - [Using external power sources with the RCX](/wiki/using_external_power_sources_with_the_rcx.html "RCX power input interfacing")
-- [Powering external devices from the RCX](/wiki/powering_external_devices_from_the_rcx.html "Powering External Devices From The RCX")
-- [Creating custom sensors for RCX](/2004/11/15/creating-custom-sensors-for-the-rcx "Creating Custom Sensors For RCX")
+- [Powering external devices from the RCX](/wiki/using_external_power_sources_with_the_rcx.html "Powering External Devices From The RCX")
+- [Creating custom sensors for RCX](/2004/11/16/creating-custom-sensors-for-the-rcx.html "Creating Custom Sensors For RCX")
 - [Using the RCX with Stepper Motors](/wiki/using_the_rcx_with_stepper_motors.html "Using The RCX With Stepper Motors")
 - [Programming the RCX with NQC](/wiki/nqc.html "Not Quite C - A Lego PBrick Programming Language")
 - Programming with Mind Script

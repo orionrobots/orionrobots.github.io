@@ -12,4 +12,4 @@ There are many educational robotic and electronic projects to get ideas. [Instru
 
 [Building an AND Gate demonstration](/wiki/and.html "AND") - This page has the definitions of the and gate, as well as going further and showing you how to build a basic one.
 
-[multitasking in robots](/wiki/multitasking_in_robots.html "Tutorial to get more than one thing happening at a time") - A quick demo of how do build a program that can do than more than one thing at a time.
+[multitasking in robots](/2006/06/30/multitasking-in-robots.html "Tutorial to get more than one thing happening at a time") - A quick demo of how do build a program that can do than more than one thing at a time.
