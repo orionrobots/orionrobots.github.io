@@ -23,7 +23,7 @@ I am currently working on a motion model for a robotics localisation system, mor
 
 While working on it, I've been scratching my head (or bashing my head) against confusing motion behaviour for the best part of 4 weeks.
 
-However, I've made 2 breakthroughs in the last few days. One of them you've seen [Geometry and Trigonometry mix ups](/robot%20building/2022/12/18/2022-12-18-trigonometry-mix-ups.html). The other I am still getting to the bottom of. The poses behave like the robot was driving in little circles!
+However, I've made 2 breakthroughs in the last few days. One of them you've seen [Geometry and Trigonometry mix ups](/2022/12/18/trigonometry-mix-ups.html). The other I am still getting to the bottom of. The poses behave like the robot was driving in little circles!
 
 ## Motion data?
 
