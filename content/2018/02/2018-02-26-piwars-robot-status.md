@@ -39,7 +39,7 @@ A brief interlude - Helena finds Danny's naming rather hilarious - Skittlebot, T
 
 Danny's idea was to buy a larger tracked RC toy cheaply from the internet, and modify that.
 
-![RC Excavator Toy](content/amazon_product_images/71Gt7tTXwUL._AC_SX679_-rc-excavator.jpg)
+![RC Excavator Toy](/amazon_product_images/71Gt7tTXwUL._AC_SX679_-rc-excavator.jpg)
 His choice was this RC Excavator - it had RC, motors, tank tracks. It was definitely looking like it would do the business, but wasn't too expensive to feel bad about tearing it apart to make something else.
 
 Each set of tracks is independently controlled from the two sticks, the Turntable can be turned, and an additional function makes the buckets move. There are lights that move in response to the actions, and the remote makes sound effects (this is quickly a bit annoying).

@@ -85,7 +85,7 @@ Looking at that datasheet, motor 1 is going to be just fine using GP2 and 3. Let
 
 Here is the wiring for the single motor.
 
-![Single motor wiring photo](/galleries/2021/06-15-pico-wireless-pack-with-motor-board/single-motor-wiring-kitronic-pico-motor.jpg)
+![Single motor wiring photo](/galleries/2021/06-15-pico-wireless-pack-with-motor-board/single-motor-wiring-kitronic-pico-motor.jpeg)
 
 I turned on the power switch, and the light lit up brighter here. This is a good sign.
 
