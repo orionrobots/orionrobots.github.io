@@ -18,5 +18,5 @@ When combined with other sets, these are quite handy for building quick sumo rob
 
 ## Related
 
-- [NQC Code Download to use Manas with the RCX - manas.nqc](assets/downloads/manas.nqc)
+- [NQC Code Download to use Manas with the RCX - manas.nqc](/assets/downloads/manas.nqc)
 - [A Technic Truck built using Manas - Created By Ian Power](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=240472)

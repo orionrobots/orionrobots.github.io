@@ -13,7 +13,7 @@ The NXT brick has a dot matrix [LCD](/wiki/lcd.html "Liquid Crystal Display") di
 
 It has ports for four digital sensors. the kit comes with [Sonar](/wiki/sonar.html "The use of sound as a sense medium"), Light, sound and touch sensors. There are additional third party sensors like colour sensors, compass sensors and others.
 
-It has three output ports, and comes with three active [servo](/wiki/servo.html "Servo Motor") motors which have position feedback, and can be used as rotation sensors too.
+It has three output ports, and comes with three active [servo](/wiki/servo_motor.html "Servo Motor") motors which have position feedback, and can be used as rotation sensors too.
 
 In terms of programming the NXT it comes with a visual "g" language based on Labview. However, Lego embraced the hacker community which grew around the RCX, and encouraged many other languages to be developed, so C compilers and so on are easily available.
 

@@ -7,7 +7,7 @@ tags: [robot building, making robots]
 I am Danny Staple, otherwise known as Orion.
 I am the creator and maintainer of OrionRobots, and have authored most of its content, along with the [Learn Robotics Programming](https://www.packtpub.com/en-us/product/learn-robotics-programming-9781803236575) book series.
 
-![Danny Staple](galleries/gallery-6-orions-images/326-danny.jpg)
+![Danny Staple](/galleries/gallery-6-orions-images/326-danny.jpg)
 
 I am a hobby robot builder who likes to build with anything I can get my hands on, including hacking old toys, building stuff from scratch or just using [Lego](/wiki/lego.html "The best known construction toy"). I am also an experienced Software Engineer with BCS Membership. It is between there and OrionRobots that I do some Open Source work, including trying to make a worthwhile contribution to [TikiWiki](http://www.tikiwiki.org) - The software OrionRobots is based upon.
 

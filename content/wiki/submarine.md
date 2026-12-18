@@ -16,7 +16,7 @@ Remember also that once underwater - radio contact becomes limited - so your rob
 
 You may require some lead ballast or weight - to overcome an air-filled objects natural buoyancy - or at least balance it enough that when descending or surfacing it will remain at the correct height.
 
-Submarine propulsion is normally done via [Propeller](/wiki/propeller.html "Propeller")s or [Impeller](/wiki/impeller.html "A method of fluid propulsion or pumping")s.
+Submarine propulsion is normally done via [Propeller](/wiki/propeller.html "Propeller")s or [Impeller](/wiki/impellor.html "A method of fluid propulsion or pumping")s.
 
 Submarines descent can be controlled by either using planes either side - and literally flying up, or by having a ballast system. A ballast system can be done with two air bladders occupying areas with perforations to let water in, or out of the model. The air pressure is controlled by an internal system with another storage tank. As the air is pumped from the bladders to the internal tank, the bladders collapse, and the water fills the space - the object then becomes heavier and descends, when the bladders are filled - the water is expelled, thus making the craft lighter and ascending.
 

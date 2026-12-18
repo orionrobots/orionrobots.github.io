@@ -32,7 +32,7 @@ Now Helena & Jonathan, his children, are part of the team too!
 
 ## The Website
 
-Orionrobots have previously hosted a set of discussion forums here, with threads preserved for reference, but now encourage discussions about robotics on [our YouTube channel](https://youtube.com/orionrobots), or [Facebook page](https://facebook.com/orionrobots). Code is mostly shared on [Github](https://github.com/orionrobots). There is information collected into a [wiki](/content/wiki) here too.
+Orionrobots have previously hosted a set of discussion forums here, with threads preserved for reference, but now encourage discussions about robotics on [our YouTube channel](https://youtube.com/orionrobots), or [Facebook page](https://facebook.com/orionrobots). Code is mostly shared on [Github](https://github.com/orionrobots). There is information collected into a [wiki](/archive.html) here too.
 
 Older projects are being moved to github, like Ldraw dat files, programs for Lego and PCB designs.
 
