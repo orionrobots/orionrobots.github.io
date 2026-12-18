@@ -101,6 +101,8 @@ Old wiki short names (`/wiki/rcx.html`, `/wiki/ir.html`, `/wiki/usb.html`) are r
 
 Old Jekyll URLs that began with a post category (`/robot%20building/2022/12/18/...`, 7 categories, posts from 2022-05 to 2023-02) are redirected to `/yyyy/mm/dd/<slug>.html` in `htaccess` when the post exists, covered by `tests/staging/features/old-category-redirect.feature`.
 
+Other legacy URLs still requested (old TikiWiki names, mistyped post dates, `.md`/`.htm` for `.html`, forum thread `.html`) are redirected near the end of `htaccess`, covered by `tests/staging/features/legacy-url-redirect.feature`. Give every redirect `L`: later rules rewrite the target and leave an empty `Location`.
+
 ## If you make changes to htaccess
 
 For an experience closer to hosting, use docker compose:
