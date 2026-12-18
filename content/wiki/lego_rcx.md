@@ -22,7 +22,8 @@ The V1.0 came with an external 9v power jack, that was later ditched. I have see
 
 ## Further RCX Projects and info
 
-- [RCX Specifications](/wiki/rcx_specifications.html "RCX Specifications")
+- [RCX Specifications](/wiki/opening_the_rcx.html#the-rcx-specifications "RCX Specifications")
+- [Opening and inside the RCX](/wiki/opening_the_rcx.html "How to disassemble an RCX, and what is inside")
 - [Connecting the RCX with Manas](/wiki/lego_manas.html "Remote control Lego robot-like kits")
 - [Using external power sources with the RCX](/wiki/using_external_power_sources_with_the_rcx.html "RCX power input interfacing")
 - [Powering external devices from the RCX](/wiki/using_external_power_sources_with_the_rcx.html "Powering External Devices From The RCX")

@@ -123,7 +123,7 @@ Most Lego bricks use high quality ABS plastic - which is slightly elastic.
 
 ## Other related specifications
 
-[RCX Specifications](/wiki/rcx_specifications.html)
+[RCX Specifications](/wiki/opening_the_rcx.html#the-rcx-specifications)
 
 [CyberMaster](/wiki/cybermaster.html)
 

@@ -12,6 +12,6 @@ OrionRobots is compiling a list of robot projects, who are behind them, what the
 - [Unnamed Trumpet Player](/wiki/unnamed_trumpet_player.html "Unnamed Trumpet Player") - Toyota
 - [Bleex](/wiki/bleex.html "Bleex") - UC Berkeley
 - [Robotic Traffic Cones](/wiki/robotic_traffic_cones.html "Robotic Traffic Cones") - UNL Robotics
-- [HexBot](/wiki/hexbot.html "HexBot")
+- HexBot
 - [iRobot](/wiki/irobot.html "iRobot") - [Rodney Brooks](/wiki/rodney_brooks.html "Rodney Brooks")
 - [RoboSapien](/wiki/robosapien.html "RoboSapien") - [Mark Tilden](/wiki/mark_tilden.html "Mark Tilden")

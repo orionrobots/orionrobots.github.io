@@ -10,5 +10,5 @@ It is considered one of the main denominations of information transfer and stora
 
 A single byte may represent one of 256 different states, usually numbered 0 through to 255.
 
-Do not confuse a byte with a [character](/wiki/character.html "A single letter, number, or symbol"), as a character may be more than one byte in size.
+Do not confuse a byte with a character, as a character may be more than one byte in size.
 The common UTF-8 encoding uses one to four bytes per character.
