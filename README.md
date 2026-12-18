@@ -97,6 +97,8 @@ For a post with images, use `content/yyyy/mm/dd-name/dd-name.md`, with a front m
 `htaccess` then redirects `/yyyy/mm/dd-name/` to the post (`/yyyy/mm/dd/dd-name.html`).
 The site smoke test fails for a post folder with no redirect.
 
+Old wiki short names (`/wiki/rcx.html`, `/wiki/ir.html`, `/wiki/usb.html`) are redirected to their renamed pages in `htaccess`, covered by `tests/staging/features/wiki-redirect.feature`.
+
 ## If you make changes to htaccess
 
 For an experience closer to hosting, use docker compose:

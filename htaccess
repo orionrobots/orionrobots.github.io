@@ -99,6 +99,12 @@ RewriteRule ^tags/python/?$ https://orionrobots.co.uk/tags/python-programming/ [
 # Gallery folder renamed from "Round up of the Challenge on Saturday the 2nd April 2005" (spaces/uppercase).
 RewriteRule ^galleries/2005-04-02-robot-building-challenge-saturday/Round\ up\ of\ the\ Challenge\ on\ Saturday\ the\ 2nd\ April\ 2005(/.*)?$ /galleries/2005-04-02-robot-building-challenge-saturday/round-up-of-the-challenge-on-saturday-the-2nd-april-2005$1 [R=301,L]
 
+# Old wiki short names for pages that were renamed. Many posts link to these; live already
+# redirects them from host-side config, so keep the rules here where they are versioned and tested.
+RewriteRule ^wiki/rcx\.html$ https://orionrobots.co.uk/wiki/lego_rcx.html [R=301,L]
+RewriteRule ^wiki/ir\.html$ https://orionrobots.co.uk/wiki/infra_red.html [R=301,L]
+RewriteRule ^wiki/usb\.html$ https://orionrobots.co.uk/wiki/universal_serial_bus.html [R=301,L]
+
 # Post folders: content/yyyy/mm/dd-name/ reaches _site for its media but has no index page,
 # so 301 the folder URL (and <folder>.html) to the post's canonical URL.
 # Don't use %{DOCUMENT_ROOT} here: IONOS shared hosting is reported not to set it to the site
