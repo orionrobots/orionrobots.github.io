@@ -17,4 +17,4 @@ WowWee have outdone themselves with their newer offering the [RoboSapien](/wiki
 
 Taking it apart, the existing sensors could be used with a user customizable microcontroller.
 
-Edit 2013: With one of the Arduino compatible controllers, and some [distance sensors](/products/hc-sr04-distance-sensor.html) to interact more with it's surroundings, this might make a great looking base for a robot project.
+Edit 2013: With one of the Arduino compatible controllers, and some [distance sensors](/wiki/hc-sr04-distance-sensor.html) to interact more with it's surroundings, this might make a great looking base for a robot project.
