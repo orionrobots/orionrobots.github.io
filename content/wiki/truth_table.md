@@ -4,7 +4,7 @@ tags: [electronics, programming, logic gates]
 title: Truth Table
 date: 2015-10-02
 ---
-A table showing the operation of a [Boolean](boolean.html) logic gate, or combination of them.
+A table showing the operation of a [Boolean](/wiki/boolean.html) logic gate, or combination of them.
 
 This works for simple cases - where you show the input lines and output signals, but cannot address any time based or more complex changes.
 
