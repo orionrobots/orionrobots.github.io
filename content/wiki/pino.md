@@ -26,7 +26,7 @@ This would be a little complex for a single [microcontroller](/wiki/microcontrol
 
 ## Related info
 
-- [Project AIKO](http://orionrobots.co.uk/tiki-view_forum.php?topics_offset=1&forumId=5) - A more recent android system being developed.
+- [Project AIKO](/forums/open_discussion/) - A more recent android system being developed.
 - [What is open source?](/wiki/open_source.html "Products and packages which are generally free.")
 - [What is an android?](/wiki/android.html "Android")
 - [Pino Toy](/wiki/pino_toy.html "The Pino Toy robot is a fairly large toy") - There is also a small toy designed to look like the copyrighted plastic shell for the PINO platform.

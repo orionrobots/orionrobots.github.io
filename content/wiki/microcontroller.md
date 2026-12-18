@@ -64,7 +64,7 @@ This page listed controllers previously that are less used currently, but preser
 - [MEGAbitty](/wiki/megabitty.html "A very small AVR microcontroller board solution") - A tiny AVR based board.
 - [PC104](/wiki/pc104.html "PC104") - A standard in industrial tiny PC based computing.
 
-For a comparison table on these devices - go to [microcontrollers roundup](/forums/electronics/preferred_microcontrollers.html).
+For a comparison table on these devices - go to [microcontrollers roundup](/forums/electronics/preferred_microcontrollers/).
 
 ### Programming Older Microcontrollers
 

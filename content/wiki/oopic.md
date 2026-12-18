@@ -51,4 +51,4 @@ If anyone has any interesting details, caveats, designs or OOPic code then send 
 
 ## More Information and comparisons
 
-For more comparisons with other MicroControllers look at the [microcontrollers roundup](/forums/electronics/preferred_microcontrollers.html) forum thread.
+For more comparisons with other MicroControllers look at the [microcontrollers roundup](/forums/electronics/preferred_microcontrollers/) forum thread.

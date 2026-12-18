@@ -22,7 +22,7 @@ You'll be introduced to tools, techniques and materials that you can use to buil
 - [Damaged Screw Head](/2005/08/20/damaged-screw-head "Getting out that really stubborn screw or bolt") - Broken screw heads are tough, so how can you get them out?
 - [Retrieving Dropped Screws](/wiki/retreiving_dropped_screws "What to do when you drop a screw, nut or bolt into the gubbins of a machine") - Getting to that screw you dropped deep in the gubbins of your robot.
 - [Choosing A Glue](/wiki/choosing_a_glue.html "Choosing the right glue, for the right job") - There are a number of glues you can use - which should you choose and why?
-- [Printed Circuit Boards](/wiki/printed_circuit_boards.html "Printed Circuit Boards") - Sooner or later you will need to think about this for advanced circuit design.
+- [Printed Circuit Boards](/wiki/pcb.html "Printed Circuit Boards") - Sooner or later you will need to think about this for advanced circuit design.
 - [Part Reuse](/wiki/part_reuse.html "Part Reuse") and [Modular Robot Design](/wiki/modular_robot_design.html "Modular Robot Design") are two areas that every robot builder should familiarise themselves with.
 - [Lego](/wiki/lego.html "The best known construction toy") and [Construction Toys](/wiki/construction_toy.html "Construction Toy").
 - [MicroControllers](/wiki/microcontroller.html) - This is a round up, including [PIC's](/wiki/pic.html "PIC"), the [Lego RCX](/wiki/rcx.html "The Lego RCX") and others.
