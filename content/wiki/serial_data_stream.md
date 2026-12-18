@@ -18,4 +18,4 @@ Remember - with a [Parallel Data Stream](/wiki/parallel_data_stream.html "Parall
 
 [Serial Servo Controller](/wiki/ssc.html)
 
-[Serial Communication On RCX](/forums/lego_discussion/is_serial_communication_with_rcx_ports_possible.html)
+[Serial Communication On RCX](/forums/lego_discussion/is_serial_communication_with_rcx_ports_possible/)
