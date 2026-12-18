@@ -10,7 +10,7 @@ tags:
 - parallel port
 title: Apache Server Monitor With Python And Led
 ---
-![Parallel Cable With LED]({{ gallery }}/thumb_cable-with-led.jpg){.class="img-rounded" style="float:left; padding-right: 4px"}
+<img src="/2004/11/05/cable-with-led.jpg" alt="Parallel Cable With LED" class="img-rounded" style="float:left; padding-right: 4px" width="256">
 Building on the LED and cable last time, I linked this up to monitor Apache, a common web server, which at the time of writing, I am using to host orionrobots.
 
 After building the initial [Simple Parallel Port LED](/2004/11/05/simple-parallel-port-led) experiment one, I set about finding an interesting use for it. The first thing that came to mind was an internet activity monitor for the OrionRobots web site.

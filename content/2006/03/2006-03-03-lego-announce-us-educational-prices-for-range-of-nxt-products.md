@@ -17,4 +17,4 @@ Also announced is that [FLL](/wiki/fll "The First Lego League") teams should not
 
 ## Mup Selected
 
-Finally - for those holding their breath, it appears that the NXT [Mindstorms User Panel](/wiki/mup) have now been selected, and the emails announcing those who have been chosen have all gone. I was not selected - so like many of you, I have to wait for the summer release. It appears that there were in the region of 5000+ applicants for this, so you can imagine how very difficult the process of shortlisting 100 would have been.
+Finally - for those holding their breath, it appears that the NXT [Mindstorms User Panel](/wiki/mdp.html) have now been selected, and the emails announcing those who have been chosen have all gone. I was not selected - so like many of you, I have to wait for the summer release. It appears that there were in the region of 5000+ applicants for this, so you can imagine how very difficult the process of shortlisting 100 would have been.

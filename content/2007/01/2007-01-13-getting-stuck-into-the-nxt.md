@@ -28,7 +28,7 @@ I built the ball holder, needed for trying out the next few things, it is on pag
 
 ![Lego Rubber Flexible Double Axle Joiner 45590](/galleries/gallery-20-lego-nxt/411-lego45590.JPG)
 
-When building this I noticed this new piece, a rubber part with two axle holes, the [45590 - Technic Axle Joiner Double Flexible](http://www.peeron.com/inv/parts/45590) according to [Peeron](/wiki/Peeron). This may be handy if motor vibrations interfere with the Ultrasonic sensor.
+When building this I noticed this new piece, a rubber part with two axle holes, the [45590 - Technic Axle Joiner Double Flexible](http://www.peeron.com/inv/parts/45590) according to [Peeron](/wiki/peeron.html). This may be handy if motor vibrations interfere with the Ultrasonic sensor.
 
 ## First Program
 
