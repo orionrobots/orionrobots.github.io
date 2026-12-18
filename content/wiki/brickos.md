@@ -9,7 +9,7 @@ It is an [Open Source](/wiki/open_source.html "Products and packages which are g
 
 ## How advanced?
 
-Normally RCX code is actually interpreted with a firmware system into code to run on the Hitachi HC-8 microcontroller - see [RCX Specifications](/wiki/rcx_specifications.html "RCX Specifications").
+Normally RCX code is actually interpreted with a firmware system into code to run on the Hitachi HC-8 microcontroller - see [RCX Specifications](/2010/01/19/opening-and-inside-the-lego-rcx.html#the-rcx-specifications "RCX Specifications").
 This however can be slow, and even [NQC](/wiki/nqc.html "Not Quite C - A Lego PBrick Programming Language") relies on this.
 There is an accelerated firmware from Dick Swan to help this, but it is still not as fast as running native code.
 
