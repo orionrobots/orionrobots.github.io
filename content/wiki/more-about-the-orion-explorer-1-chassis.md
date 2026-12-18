@@ -11,7 +11,7 @@ This chassis is a perfect starting point for building a robot. It came with 4 wh
 
 It is the basis of the [Orion Explorer 1 Robot Building Kit](/products/orion-explorer-1-robot-kit.html).
 
-<a href="orion-explorer-1-robot-kit"><img src="/galleries/orion-explorer1-robot/IMG_0815_medium.jpg" /><img src="/galleries/orion-explorer1-robot/IMG_0814_medium.jpg" width="120" height="180" /><img src="/galleries/orion-explorer1-robot/IMG_0812_medium.jpg" width="207" height="180" /></a>
+<a href="/products/orion-explorer-1-robot-kit.html"><img src="/galleries/orion-explorer1-robot/IMG_0815_medium.jpg" /><img src="/galleries/orion-explorer1-robot/IMG_0814_medium.jpg" width="120" height="180" /><img src="/galleries/orion-explorer1-robot/IMG_0812_medium.jpg" width="207" height="180" /></a>
 
 The chassis platforms are pre-drilled with various holes and a large cable port so you can attach things without needing to bring your own drill out.
 
