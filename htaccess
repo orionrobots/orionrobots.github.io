@@ -105,6 +105,15 @@ RewriteRule ^wiki/rcx\.html$ https://orionrobots.co.uk/wiki/lego_rcx.html [R=301
 RewriteRule ^wiki/ir\.html$ https://orionrobots.co.uk/wiki/infra_red.html [R=301,L]
 RewriteRule ^wiki/usb\.html$ https://orionrobots.co.uk/wiki/universal_serial_bus.html [R=301,L]
 
+# Old Jekyll permalinks put a post's front matter category first: /<category>/yyyy/mm/dd/<slug>.html,
+# with or without the yyyy-mm-dd- prefix on the slug. Only posts from 2022-05 to 2023-02 had a
+# category, and these are the values they used. 301 to the current /yyyy/mm/dd/<slug>.html, but only
+# when that post exists. %1 is the site folder: everything before the category in REQUEST_FILENAME,
+# which Apache cuts off at the first path part that doesn't exist, so don't count parts from the end.
+RewriteCond %{REQUEST_FILENAME} ^(.*)/(?:robot(?:\ |-)building|robot-programming|robotics-at-home|robot-books|robots-in-the-news|robot-content)(?:/|$)
+RewriteCond %1/$1/$2/$3/$4 -f
+RewriteRule ^(?:robot(?:\ |-)building|robot-programming|robotics-at-home|robot-books|robots-in-the-news|robot-content)/(\d{4})/(\d{2})/(\d{2})/(?:\d{4}-\d{2}-\d{2}-)?([^/]+\.html)$ https://orionrobots.co.uk/$1/$2/$3/$4 [R=301,L]
+
 # Post folders: content/yyyy/mm/dd-name/ reaches _site for its media but has no index page,
 # so 301 the folder URL (and <folder>.html) to the post's canonical URL.
 # Don't use %{DOCUMENT_ROOT} here: IONOS shared hosting is reported not to set it to the site
