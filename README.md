@@ -99,6 +99,8 @@ The site smoke test fails for a post folder with no redirect.
 
 Old wiki short names (`/wiki/rcx.html`, `/wiki/ir.html`, `/wiki/usb.html`) are redirected to their renamed pages in `htaccess`, covered by `tests/staging/features/wiki-redirect.feature`.
 
+Old Jekyll URLs that began with a post category (`/robot%20building/2022/12/18/...`, 7 categories, posts from 2022-05 to 2023-02) are redirected to `/yyyy/mm/dd/<slug>.html` in `htaccess` when the post exists, covered by `tests/staging/features/old-category-redirect.feature`.
+
 ## If you make changes to htaccess
 
 For an experience closer to hosting, use docker compose:
