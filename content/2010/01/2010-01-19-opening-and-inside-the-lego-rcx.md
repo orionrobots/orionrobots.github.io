@@ -1,10 +1,11 @@
 ---
-layout: page
-title: Opening and Inside the Lego RCX
-tags: [lego rcx, mindstorms, microcontroller, electronics, robot building]
 date: 2010-01-19 06:44:06
+description: Opening and Inside the Lego RCX - specifications, internals, teardown steps and H8 details
+tags: [robotics, lego, lego rcx, mindstorms, microcontroller, electronics]
+title: Opening and Inside the Lego RCX
+layout: post
 ---
-The specifications, internals, teardown steps and microcontroller details for the Lego RCX, split out of [The Lego RCX, Inside and Out](/2010/01/19/the-lego-rcx-inside-and-out.html), which was written on 2010-01-19 and has the wider guide to programming, buying and using the RCX.
+The specifications, internals, teardown steps and microcontroller details for the Lego RCX. These were part of [The Lego RCX, Inside and Out](/2010/01/19/the-lego-rcx-inside-and-out.html), which has the wider guide to programming, buying and using the RCX, and are kept here with the same date.
 See also the [RCX mainboard](/wiki/rcx_mainboard.html) close-ups and the general [Lego RCX](/wiki/lego_rcx.html) page.
 
 ## The RCX Specifications

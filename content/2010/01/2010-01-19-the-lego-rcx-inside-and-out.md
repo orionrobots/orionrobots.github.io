@@ -108,7 +108,7 @@ Top find - a complete, even better MISB (mint in sealed box) RIS 1.0 set.
 
 ## Inside The RCX, Opening It, and Specifications
 
-The specifications, photos of the internals, the steps for opening an RCX, and the Hitachi H8 details now live on their own page: [Opening and Inside the Lego RCX](/wiki/opening_the_rcx.html).
+The specifications, photos of the internals, the steps for opening an RCX, and the Hitachi H8 details now live on their own page: [Opening and Inside the Lego RCX](/2010/01/19/opening-and-inside-the-lego-rcx.html).
 
 ## Lego RCX - The Genre Defining Robot Toy
 
