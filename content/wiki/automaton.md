@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Automaton
-tags: [robots]
+tags: [robots, al jazari]
 date: 2013-05-18 17:02:35
 ---
 An Automaton is a kind of robotic or animated toy. They tend to exhibit fairly complex and anthropomorphic (human or animal like) behaviour.
