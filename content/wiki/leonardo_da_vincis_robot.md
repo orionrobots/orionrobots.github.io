@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Leonardo Da Vincis Robot
-tags: [robots]
+tags: [robots, al jazari]
 date: 2006-01-15 10:22:15
 ---
 <a href="/wiki/leonardo_da_vinci.html" title="Leonardo Da Vinci">Leonardo Da Vinci</a> made sketches of a humanoid robot using metal linkages and a lot of mechanical gears. It was possibly capable of sitting up, waving its arms, flexing its neck, moving its neck, and moving an anatomically correct jaw and was powered by falling weights.

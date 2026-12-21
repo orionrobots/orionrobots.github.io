@@ -319,6 +319,13 @@ RewriteCond %{QUERY_STRING} ^page=Skid(?:\+|%20)Steering$ [NC]
 RewriteRule ^tiki-index\.php$ https://orionrobots.co.uk/wiki/skid_steering.html? [R=301,L]
 RewriteCond %{QUERY_STRING} ^page=rodney(?:\+|%20)brooks$ [NC]
 RewriteRule ^tiki-index\.php$ https://orionrobots.co.uk/wiki/rodney_brooks.html? [R=301,L]
+# Pages that moved to dated posts, and Al Jazari (no page of its own, so the tag page for the wiki pages that mention him).
+RewriteCond %{QUERY_STRING} ^page=Apache(?:\+|%20)Monitor(?:\+|%20)With(?:\+|%20)Python(?:\+|%20)And(?:\+|%20)An(?:\+|%20)LED$ [NC]
+RewriteRule ^tiki-index\.php$ https://orionrobots.co.uk/2004/11/14/apache-monitor-with-python-and-led.html? [R=301,L]
+RewriteCond %{QUERY_STRING} ^page=Interfacing(?:\+|%20)an(?:\+|%20)LED(?:\+|%20)to(?:\+|%20)an(?:\+|%20)RCX(?:\+|%20)Port$ [NC]
+RewriteRule ^tiki-index\.php$ https://orionrobots.co.uk/2006/07/12/interfacing_an_led_to_an_rcx_port.html? [R=301,L]
+RewriteCond %{QUERY_STRING} ^page[=:]Al(?:\+|%20)Jazari$ [NC]
+RewriteRule ^tiki-index\.php$ https://orionrobots.co.uk/tags/al-jazari/? [R=301,L]
 
 # Legacy URLs still requested (Search Console 404s). On IONOS, MultiViews turns near-miss URLs such as
 # a wrong extension into "300 Multiple Choices", which Google treats as a soft 404, so 301 them.
