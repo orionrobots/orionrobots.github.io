@@ -336,6 +336,13 @@ RewriteRule ^Tri.?Star.?Wheels/?$ https://orionrobots.co.uk/wiki/tri_star_wheels
 # Posts linked with a mistyped date (the real dates are in each post's front matter).
 RewriteRule ^2023/06/12/mearm-robot-two-arms-pass-the-parcel(\.html)?$ https://orionrobots.co.uk/2023/06/07/mearm-robot-two-arms-pass-the-parcel.html [R=301,L]
 RewriteRule ^2023/11/(?:20|21|22|28)/coder-dojo-robot-wall-avoiding(\.html)?$ https://orionrobots.co.uk/2023/11/12/coder-dojo-robot-wall-avoiding.html [R=301,L]
+# Old broken relative links produced doubled paths, /yyyy/mm/dd/[{/]yyyy/mm/dd/<slug>: keep the inner post URL.
+RewriteRule ^(?:\d{4}/\d{2}/\d{2}|wiki)/\{?/?(\d{4}/\d{2}/\d{2}/[^/]+?)(?:\.html)?/?$ https://orionrobots.co.uk/$1.html [R=301,L]
+# Jekyll source paths: /wiki/_posts/yyyy-mm-dd-<slug>.md
+RewriteRule ^wiki/_posts/(\d{4})-(\d{2})-(\d{2})-([^/]+)\.md$ https://orionrobots.co.uk/$1/$2/$3/$4.html [R=301,L]
+# Renamed or re-dated posts.
+RewriteRule ^2004/11/05/simple_parallel_port_led\.html$ https://orionrobots.co.uk/2004/11/05/simple-parallel-port-led.html [R=301,L]
+RewriteRule ^2023/08/15/i2s-playback-with-raspberry-pi-pico/?$ https://orionrobots.co.uk/2023/09/04/i2s-playback.html [R=301,L]
 # Wrong extension, only when the page exists (%1 is the site folder from REQUEST_FILENAME; the
 # parts before the extension all exist as folders, so it is not cut short as in the category rule).
 # /wiki/<name>.md -> /wiki/<name>.html

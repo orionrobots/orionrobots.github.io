@@ -105,6 +105,8 @@ Other legacy URLs still requested (old TikiWiki names, mistyped post dates, `.md
 
 Old `tiki-index.php?page=Name` URLs for existing wiki pages have one explicit rule each (tests: `tiki-page-redirect.feature`); add one when a new old-site page turns up in Search Console.
 
+Doubled post paths (`/yyyy/mm/dd/yyyy/mm/dd/slug`, from old broken relative links), `/wiki/_posts/*.md` and a few renamed posts redirect to the real post (tests: `doubled-path-redirect.feature`).
+
 ## If you make changes to htaccess
 
 For an experience closer to hosting, use docker compose:
