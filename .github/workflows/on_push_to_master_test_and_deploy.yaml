@@ -128,5 +128,6 @@ jobs:
           check_redirect /robot-building/2022/12/27/maixsense-a010-day-2-sipeed-support.html /2022/12/27/maixsense-a010-day-2-sipeed-support.html
           check_redirect /Leonardo+Da+Vincis+Tank /wiki/leonardo_da_vincis_tank.html
           check_redirect /wiki/furby.md /wiki/furby.html
+          check_redirect "/tiki-index.php?page=Skid+Steering" /wiki/skid_steering.html
           check_redirect /2023/11/22/coder-dojo-robot-wall-avoiding /2023/11/12/coder-dojo-robot-wall-avoiding.html
           check_redirect /2023/08/05/raspberry-pi-pico-line-follower/ /2023/08/05/raspberry-pi-pico-line-follower.html
