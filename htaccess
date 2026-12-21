@@ -288,16 +288,40 @@ RewriteRule "^forumthread1" /forums/announcements/new_site? [R,L]
 RewriteRule ^blogs?$                archive.html                      [L]
 
 RewriteRule "^Getting[^_]?Started(.*)" /getting_started.html [R,L]
-RewriteRule "^Leonardo.?Da.?Vincis.?Tank(.*)" /wiki/leonardo_da_vincis_tank.html [R]
-RewriteRule "^Leonardo.?Da.?Vincis.?Helicopter(.*)" /wiki/leonardo_da_vinci.html [R]
-RewriteRule "^Fixing.?A.?Broken.?Wire(.*)" /2004/11/14/fixing-a-broken-wire [R]
+RewriteRule "^Leonardo.?Da.?Vincis.?Tank(.*)" https://orionrobots.co.uk/wiki/leonardo_da_vincis_tank.html [R=301,L]
+RewriteRule "^Leonardo.?Da.?Vincis.?Helicopter(.*)" https://orionrobots.co.uk/wiki/leonardo_da_vinci.html [R=301,L]
+RewriteRule "^Fixing.?A.?Broken.?Wire(.*)" https://orionrobots.co.uk/2004/11/14/fixing-a-broken-wire.html [R=301,L]
 RewriteRule "^Lego.?Specifications(.*)" /wiki/lego_specifications.html [R,L]
-RewriteRule "^i-Cybie.?Robot.?Dog(.*)" /2004/11/14/i-cybie-robot-dog [R,L]
+RewriteRule "^i-Cybie.?Robot.?Dog(.*)" https://orionrobots.co.uk/2004/11/14/i-cybie-robot-dog.html [R=301,L]
 RewriteRule "^leonardo_da_vincis_tank.html" /wiki/leonardo_da_vincis_tank.html [R,L]
 RewriteRule "^Simple.?Parallel.?Port.?LED.?Board" /2004/11/05/simple-parallel-port-led.html [R,L]
 
 RewriteCond  %{QUERY_STRING} page=Simple.?Parallel.?Port.?LED.?Board
 RewriteRule "^tiki-index.php" /2004/11/05/simple-parallel-port-led.html [R,L]
+
+# Legacy URLs still requested (Search Console 404s). On IONOS, MultiViews turns near-miss URLs such as
+# a wrong extension into "300 Multiple Choices", which Google treats as a soft 404, so 301 them.
+# Old TikiWiki page names, with spaces as + or %20.
+RewriteRule ^William.?Grey.?Walter/?$ https://orionrobots.co.uk/wiki/william_grey_walter.html [R=301,L]
+RewriteRule ^Choosing.?A.?Glue/?$ https://orionrobots.co.uk/wiki/choosing_a_glue.html [R=301,L]
+RewriteRule ^Tri.?Star.?Wheels/?$ https://orionrobots.co.uk/wiki/tri_star_wheels.html [R=301,L]
+# Posts linked with a mistyped date (the real dates are in each post's front matter).
+RewriteRule ^2023/06/12/mearm-robot-two-arms-pass-the-parcel(\.html)?$ https://orionrobots.co.uk/2023/06/07/mearm-robot-two-arms-pass-the-parcel.html [R=301,L]
+RewriteRule ^2023/11/(?:20|21|22|28)/coder-dojo-robot-wall-avoiding(\.html)?$ https://orionrobots.co.uk/2023/11/12/coder-dojo-robot-wall-avoiding.html [R=301,L]
+# Wrong extension, only when the page exists (%1 is the site folder from REQUEST_FILENAME; the
+# parts before the extension all exist as folders, so it is not cut short as in the category rule).
+# /wiki/<name>.md -> /wiki/<name>.html
+RewriteCond %{REQUEST_FILENAME} ^(.*)/wiki/[^/]+\.md$
+RewriteCond %1/wiki/$1.html -f
+RewriteRule ^wiki/([^/]+)\.md$ https://orionrobots.co.uk/wiki/$1.html [R=301,L]
+# /yyyy/mm/dd/<slug>.htm -> .html
+RewriteCond %{REQUEST_FILENAME} ^(.*)/\d{4}/\d{2}/\d{2}/[^/]+\.htm$
+RewriteCond %1/$1.html -f
+RewriteRule ^(\d{4}/\d{2}/\d{2}/[^/]+)\.htm$ https://orionrobots.co.uk/$1.html [R=301,L]
+# Forum threads are folders: /forums/<topic>/<thread>.html -> /forums/<topic>/<thread>/
+RewriteCond %{REQUEST_FILENAME} ^(.*)/forums/[^/]+/[^/]+\.html$
+RewriteCond %1/forums/$1/$2/index.html -f
+RewriteRule ^forums/([^/]+)/([^/]+)\.html$ https://orionrobots.co.uk/forums/$1/$2/ [R=301,L]
 
 RewriteRule "^Building.?An.?Experimenting.?Parallel.?Cable" /2004/11/05/simple-parallel-port-led.html [R,L]
 RewriteRule "^Apache.?Monitor.?With.?Python.?And.?An.?LED" /2004/11/14/apache-monitor-with-led.html [R,L]
