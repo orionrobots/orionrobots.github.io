@@ -577,3 +577,47 @@ Then('the page should not be marked for the search index', async function () {
   const marked = await page.locator('[data-pagefind-body]').count()
   if (marked) throw new Error('Forum page has data-pagefind-body, so it would be indexed')
 })
+
+// Colour theme selector - a fresh context per scenario, so no stored choice.
+const THEME_BACKGROUNDS = { light: 'rgb(255, 255, 255)', dark: 'rgb(27, 29, 28)' }
+let themeContext
+
+After({ tags: '@theme' }, async function () {
+  if (themeContext) await themeContext.close()
+  themeContext = undefined
+})
+
+Given(/^a new visitor whose system prefers (light|dark) opens the index page$/, async function (colorScheme) {
+  themeContext = await browser.newContext({ colorScheme, viewport: { width: 1200, height: 800 } })
+  await themeContext.addCookies([{ name: CONSENT_COOKIE, value: 'y', url: BASE_URL }])
+  page = await themeContext.newPage()
+  await page.goto(BASE_URL, { waitUntil: 'load', timeout: 30000 })
+})
+
+When('the {string} theme is chosen', async function (theme) {
+  await page.locator(`label[for="theme-${theme}"]`).click()
+})
+
+When('the page is reloaded', async function () {
+  await page.reload({ waitUntil: 'load', timeout: 30000 })
+})
+
+When(/^the system preference changes to (light|dark)$/, async function (colorScheme) {
+  await page.emulateMedia({ colorScheme })
+})
+
+Then(/^the page should be shown in (light|dark) mode$/, async function (theme) {
+  try {
+    await page.waitForFunction(expected => {
+      const content = document.querySelector('body > .container')
+      return window.getComputedStyle(content).backgroundColor === expected
+    }, THEME_BACKGROUNDS[theme], { timeout: 5000 })
+  } catch (error) {
+    throw new Error(`Page content is not on the ${theme} background`)
+  }
+})
+
+Then('the {string} theme should be selected', async function (theme) {
+  const selected = await page.locator('#theme-selector input:checked').getAttribute('value')
+  if (selected !== theme) throw new Error(`Expected theme "${theme}" to be selected, got "${selected}"`)
+})
