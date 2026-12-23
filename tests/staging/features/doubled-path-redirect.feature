@@ -1,3 +1,4 @@
+@live
 Feature: Doubled-path and renamed post URLs redirect to the post
 
   Scenario Outline: a mangled post URL 301s to the real post

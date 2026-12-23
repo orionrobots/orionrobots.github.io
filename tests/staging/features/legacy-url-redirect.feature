@@ -1,3 +1,4 @@
+@live
 Feature: Legacy URLs redirect to the current page
 
   Scenario Outline: a legacy URL 301s to the current page

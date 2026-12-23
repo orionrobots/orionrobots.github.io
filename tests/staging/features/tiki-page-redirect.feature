@@ -1,3 +1,4 @@
+@live
 Feature: Old TikiWiki page URLs redirect to the wiki page
 
   Scenario Outline: a tiki-index.php page URL 301s to the wiki page

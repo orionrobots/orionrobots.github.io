@@ -1,3 +1,4 @@
+@live
 Feature: Old wiki short names redirect to the renamed pages
 
   Scenario Outline: an old wiki name 301s to the current page

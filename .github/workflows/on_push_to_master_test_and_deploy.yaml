@@ -22,6 +22,7 @@ on:
       - '.github/workflows/on_call_staging_test.yaml'
       - '.github/workflows/on_call_ci_images.yaml'
       - '.github/scripts/ensure_ci_image.sh'
+      - '.github/scripts/check_site_is_up.sh'
       - 'package.json'
       - 'package-lock.json'
       - 'webpack.config.js'
@@ -104,33 +105,33 @@ jobs:
           remote_user: ${{ secrets.ORIONROBOTS_DEPLOY_USER }}
           remote_key: ${{ secrets.ORIONROBOTS_DEPLOY_KEY }}
 
-      # Checks
+  # The @live features also run on staging before the deploy; repeating them here
+  # catches differences in how the live host resolves paths.
+  live_test:
+    concurrency: live_environment
+    runs-on: ubuntu-latest
+    needs: [ci_images, deploy]
+    permissions:
+      contents: read
+      packages: read
+    env:
+      TEST_IMAGE_TAG: ${{ needs.ci_images.outputs.test_tag }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
       - name: Check if the site is up
-        run: |
-          curl -I -L -f https://orionrobots.co.uk/
-          curl -I -L -f https://orionrobots.co.uk/construction_guide.html
-          curl -I -L -f https://orionrobots.co.uk/wiki/lego
-          # Redirects which depend on how the live host resolves paths
-          check_redirect() {
-            local got
-            got=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' "https://orionrobots.co.uk$1")
-            echo "$1 -> $got"
-            [ "$got" = "301 https://orionrobots.co.uk$2" ]
-          }
-          check_redirect /2025/01/04-thanks-to-github/ /2025/01/04/04-thanks-to-github.html
-          check_redirect /2024/06/01-pi-top-power-supply/ /2024/06/01/pi-top-power-supply.html
-          check_redirect /2025/10/18-discovery-magic/ /2025/09/11/18-discovery-magic.html
-          check_redirect /construction_guide/ /construction_guide.html
-          check_redirect /wiki/rcx.html /wiki/lego_rcx.html
-          check_redirect /wiki/ir.html /wiki/infra_red.html
-          check_redirect /wiki/usb.html /wiki/universal_serial_bus.html
-          check_redirect /robot%20building/2022/12/18/2022-12-18-trigonometry-mix-ups.html /2022/12/18/trigonometry-mix-ups.html
-          check_redirect /robot-building/2022/12/27/maixsense-a010-day-2-sipeed-support.html /2022/12/27/maixsense-a010-day-2-sipeed-support.html
-          check_redirect /Leonardo+Da+Vincis+Tank /wiki/leonardo_da_vincis_tank.html
-          check_redirect /wiki/furby.md /wiki/furby.html
-          check_redirect "/tiki-index.php?page=Skid+Steering" /wiki/skid_steering.html
-          check_redirect "/tiki-index.php?page=Al+Jazari" /tags/al-jazari/
-          check_redirect /2023/08/29/2023/08/05/raspberry-pi-pico-line-follower /2023/08/05/raspberry-pi-pico-line-follower.html
-          check_redirect /wiki/_posts/2005-08-02-robotic-toys-and-gadgets.md /2005/08/02/robotic-toys-and-gadgets.html
-          check_redirect /2023/11/22/coder-dojo-robot-wall-avoiding /2023/11/12/coder-dojo-robot-wall-avoiding.html
-          check_redirect /2023/08/05/raspberry-pi-pico-line-follower/ /2023/08/05/raspberry-pi-pico-line-follower.html
+        run: .github/scripts/check_site_is_up.sh https://orionrobots.co.uk
+
+      - name: Login to Docker
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+
+      # Compose pulls the prebuilt test image, or builds it if the pull fails
+      - name: Run the live BDD tests
+        run: >-
+          docker compose -f docker-compose.yml -f docker-compose.ci.yml
+          run --rm --env BASE_URL=https://orionrobots.co.uk
+          test npm run test:bdd -- --tags @live

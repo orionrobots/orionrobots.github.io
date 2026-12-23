@@ -1,3 +1,4 @@
+@live
 Feature: Post folder URLs redirect to the post
 
   Scenario Outline: a post folder URL 301s to the canonical post URL
