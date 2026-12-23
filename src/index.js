@@ -5,6 +5,9 @@ import 'bootstrap'
 import './bundle.scss'
 import './cookiechoices.js'
 import { setupChoices } from './cookiechoices.js'
+import { setupTheme } from './theme.js'
+
+setupTheme()
 
 export function addPostAdminButton (postSlug) {
   const navbar = document.querySelector('.nav, .navbar-nav')

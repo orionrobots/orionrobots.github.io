@@ -17,6 +17,29 @@
   font-display: swap;
 }
 
+/* Site colours. Bootstrap's own (--bs-*) switch on the same attribute, which
+  src/theme.js sets on <html>. */
+:root {
+  --site-link: #418C5A;
+  --site-sharing: black;
+  --site-tag-row-bg: rgb(233, 209, 202);
+  --site-table-border: #000;
+  --site-table-stripe-bg: #f2f2f2;
+  --site-code-bg: #f5f2f0;
+  --site-bar-bg: #eee;
+}
+
+[data-bs-theme="dark"] {
+  --site-link: #6fc48d;
+  --site-sharing: var(--bs-body-color);
+  --site-tag-row-bg: #3a2f2c;
+  --site-table-border: #5c605e;
+  --site-table-stripe-bg: #262928;
+  --site-code-bg: #2b2e2d;
+  --site-bar-bg: #2b2e2d;
+  --bs-secondary-rgb: 173, 181, 189;
+}
+
 .pl-spacing {
   float: left !important;
   padding-right: 4px;
@@ -27,7 +50,7 @@
   margin: 16px 0 0;
   padding: 4px 0 0;
   margin-top: 0;
-  color: black;
+  color: var(--site-sharing);
   font-weight: bold;
 }
 
@@ -97,7 +120,7 @@
 
 body {
   /* One 960x355 image, used twice: nebula end pinned left, circuit end pinned
-     right, so both show in the margins either side of the content. */
+    right, so both show in the margins either side of the content. */
   background-color: #000;
   background-image:
     url("/assets/themes/orionrobots/images/orion_content_bg_bright.jpg"),
@@ -109,11 +132,11 @@ body {
 }
 
 body .container {
-  background-color: white;
+  background-color: var(--bs-body-bg);
 }
 
 a {
-  color: #418C5A;
+  color: var(--site-link);
 }
 
 .post_summary :first-child {
@@ -281,7 +304,7 @@ footer {
 }
 
 .tag-row {
-  background-color: rgb(233, 209, 202);
+  background-color: var(--site-tag-row-bg);
   padding: 4px;
 }
 
@@ -292,7 +315,7 @@ article table {
 
 article table th,
 article table td {
-  border: 1px solid #000;
+  border: 1px solid var(--site-table-border);
   padding: 2px 6px;
 }
 
@@ -302,5 +325,103 @@ article table th {
 }
 
 article table tr:nth-child(even) {
-  background-color: #f2f2f2;
+  background-color: var(--site-table-stripe-bg);
+}
+
+/* Dark mode fixes for things that don't take their colour from a variable */
+
+/* The bg-light and text-dark utilities read these */
+[data-bs-theme="dark"] .tag-row .badge {
+  --bs-light-rgb: 43, 46, 45;
+  --bs-dark-rgb: 213, 215, 210;
+}
+
+/* The menu icon turns white in dark mode */
+[data-bs-theme="dark"] .navbar-toggler {
+  background-color: var(--bs-body-bg);
+}
+
+/* Diagrams drawn in black on a transparent background need paper behind them */
+[data-bs-theme="dark"] article img {
+  background-color: white;
+}
+
+/* Cells with their own colour (resistor code table) keep dark text */
+[data-bs-theme="dark"] article td[bgcolor] {
+  color: #212529;
+}
+
+/* Code blocks: the Prism theme is light only */
+[data-bs-theme="dark"] pre[class*="language-"],
+[data-bs-theme="dark"] code[class*="language-"] {
+  color: #d5d7d2;
+  text-shadow: none;
+}
+
+[data-bs-theme="dark"] pre[class*="language-"] {
+  background: var(--site-code-bg);
+}
+
+[data-bs-theme="dark"] .token.comment,
+[data-bs-theme="dark"] .token.prolog,
+[data-bs-theme="dark"] .token.doctype,
+[data-bs-theme="dark"] .token.cdata {
+  color: #9aa5a0;
+}
+
+[data-bs-theme="dark"] .token.punctuation {
+  color: #b9bdb9;
+}
+
+[data-bs-theme="dark"] .token.property,
+[data-bs-theme="dark"] .token.tag,
+[data-bs-theme="dark"] .token.boolean,
+[data-bs-theme="dark"] .token.number,
+[data-bs-theme="dark"] .token.constant,
+[data-bs-theme="dark"] .token.symbol,
+[data-bs-theme="dark"] .token.deleted {
+  color: #f0a08a;
+}
+
+[data-bs-theme="dark"] .token.selector,
+[data-bs-theme="dark"] .token.attr-name,
+[data-bs-theme="dark"] .token.string,
+[data-bs-theme="dark"] .token.char,
+[data-bs-theme="dark"] .token.builtin,
+[data-bs-theme="dark"] .token.inserted {
+  color: #a5d07c;
+}
+
+[data-bs-theme="dark"] .token.operator,
+[data-bs-theme="dark"] .token.entity,
+[data-bs-theme="dark"] .token.url {
+  color: #d8b98a;
+  background: none;
+}
+
+[data-bs-theme="dark"] .token.atrule,
+[data-bs-theme="dark"] .token.attr-value,
+[data-bs-theme="dark"] .token.keyword {
+  color: #7cc0e8;
+}
+
+[data-bs-theme="dark"] .token.function,
+[data-bs-theme="dark"] .token.class-name {
+  color: #f09db5;
+}
+
+[data-bs-theme="dark"] .token.regex,
+[data-bs-theme="dark"] .token.important,
+[data-bs-theme="dark"] .token.variable {
+  color: #f0c060;
+}
+
+/* Pagefind search page. Its stylesheet loads later and sets these on :root, so
+  html is needed to win. */
+html[data-bs-theme="dark"] {
+  --pagefind-ui-primary: var(--site-link);
+  --pagefind-ui-text: var(--bs-body-color);
+  --pagefind-ui-background: var(--bs-body-bg);
+  --pagefind-ui-border: var(--bs-border-color);
+  --pagefind-ui-tag: var(--site-code-bg);
 }
