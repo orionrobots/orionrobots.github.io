@@ -1,3 +1,4 @@
+@live
 Feature: Old category-prefixed post URLs redirect to the post
 
   Scenario Outline: an old /<category>/yyyy/mm/dd/<slug>.html URL 301s to the current post URL

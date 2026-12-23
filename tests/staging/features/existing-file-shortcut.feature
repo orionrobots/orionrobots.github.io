@@ -1,3 +1,4 @@
+@live
 Feature: Real files and directories are served as-is by the htaccess rewrite rules
 
   Scenario Outline: an existing file or directory is served without being rewritten

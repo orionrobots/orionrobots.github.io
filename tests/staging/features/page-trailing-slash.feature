@@ -1,3 +1,4 @@
+@live
 Feature: A page URL with a trailing slash redirects to the page
 
   # With MultiViews on, /x/ reaches the rewrite rules as x.html with PATH_INFO "/".
