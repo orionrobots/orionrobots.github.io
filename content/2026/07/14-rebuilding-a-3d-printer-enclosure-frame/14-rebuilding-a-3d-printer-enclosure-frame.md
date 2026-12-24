@@ -21,7 +21,7 @@ It has clearly seen better days. It's holding up just enough to print.
 
 My idea is to buy aluminium extrusions, and corner parts, and use that to reconstruct a more solid internal frame, since the cover seems quite rugged.
 
-Today I found ooznest.co.uk, a vendor that sells pre-cut aluminium extrusion lengths.
+Today I found [ooznest.co.uk](https://ooznest.co.uk), a vendor that sells pre-cut aluminium extrusion lengths.
 
 {% img_responsive "aluminium-extrusion.png", "Aluminium Extrusions" %}
 
