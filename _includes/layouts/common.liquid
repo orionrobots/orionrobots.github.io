@@ -37,7 +37,7 @@
         {%- if social_image != "" %}
             {%- capture social_image %}{{ BASE_PATH }}{{ social_image }}{% endcapture %}
         {%- else %}
-            {%- capture social_image %}{{ ASSET_PATH }}/images/social-banner.jpg{% endcapture %}
+            {%- capture social_image %}{{ ASSET_PATH }}/images/social-banner-2026.jpg{% endcapture %}
         {%- endif %}
         <meta name="og:image" property="og:image" content="{{ social_image }}" />
         <meta name="twitter:image" content="{{ social_image }}" />
@@ -77,10 +77,10 @@
                     </nav>
                     <h2 class="page-header" data-pagefind-meta="title" data-pagefind-weight="5">{{ title }} {% if tagline %}<small>{{tagline}}</small>{% endif %}</h2>
                     <div class="row-fluid post-full">
-                        <div class="span12">                        
+                        <div class="span12">
                             {% block post_info %}{% endblock %}
                         </div>
-                    </div>  
+                    </div>
                     <article>
                     {% block content %}{% endblock %}
                     {{ content }}
