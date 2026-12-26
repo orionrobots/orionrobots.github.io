@@ -96,7 +96,7 @@ jobs:
 
       # Sync the files
       - name: Sync the site over
-        uses: burnett01/rsync-deployments@b8733f9f81fe2d9c29b756e57cd373429be7bae2 # v9
+        uses: burnett01/rsync-deployments@eea155aea7bed53cd41c724362db5d4bb0020653 # v10
         with:
           switches: -a
           path: _site/
