@@ -37,8 +37,6 @@ Although we will take measures internally to prevent such occurrences, the conte
 
 We will not ask for or disclose any other personal information from any reader or user.
 
-Orionrobots.co.uk is a participant in the Amazon Europe S.à r.l. Associates Programme, an affiliate advertising programme designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.co.uk.
-
 <h1  id="Cookie_Policy">Cookie Policy</h1>
 
 Like most websites, Orionrobots uses cookies to store login information so you do not need to re-enter your details as you navigate or return to the site.
